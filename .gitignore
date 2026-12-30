@@ -1,0 +1,6 @@
+live-runs/
+node_modules/
+dist/
+__pycache__/
+*.db
+.DS_Store
