@@ -1,0 +1,58 @@
+{
+  "id": "product-records",
+  "name": "Product Records",
+  "tools": [
+    {
+      "name": "read_release",
+      "description": "Reads one release record in full. Reads only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "release_id": {
+            "type": "string",
+            "description": "Release that has just shipped"
+          }
+        },
+        "required": [
+          "release_id"
+        ]
+      }
+    },
+    {
+      "name": "search_requests",
+      "description": "Searches customer requests by meaning or words. Reads only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Feature name, or the problem in a customer's own words"
+          },
+          "page": {
+            "type": "number",
+            "description": "Page of results to return, so no request is missed"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "read_request",
+      "description": "Reads one original customer request. Reads only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "description": "Request to check against its original wording"
+          }
+        },
+        "required": [
+          "request_id"
+        ]
+      }
+    }
+  ]
+}

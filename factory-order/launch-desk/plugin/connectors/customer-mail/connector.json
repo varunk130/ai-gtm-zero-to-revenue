@@ -1,0 +1,153 @@
+{
+  "id": "customer-mail",
+  "name": "Customer Mail",
+  "tools": [
+    {
+      "name": "save_draft",
+      "description": "Saves a message for owner review. Changes something outside the team.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "account_id": {
+            "type": "string",
+            "description": "Customer the message is for"
+          },
+          "account_owner": {
+            "type": "string",
+            "description": "Person who must approve the message"
+          },
+          "recipient_email": {
+            "type": "string",
+            "description": "Permitted contact at the customer"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Subject line of the message"
+          },
+          "body": {
+            "type": "string",
+            "description": "Full text of the message"
+          },
+          "no_email_request": {
+            "type": "boolean",
+            "description": "True if the customer or contact asked for no email"
+          },
+          "legal_hold": {
+            "type": "boolean",
+            "description": "True if the account is under a legal hold"
+          },
+          "quiet_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a quiet month, in percent"
+          },
+          "normal_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a normal month, in percent"
+          },
+          "busy_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a busy month, in percent"
+          },
+          "release_proof": {
+            "type": "string",
+            "description": "Release record lines that support each claim"
+          },
+          "unproven_claims": {
+            "type": "number",
+            "description": "Count of claims without a supporting release line"
+          }
+        },
+        "required": [
+          "account_id",
+          "account_owner",
+          "recipient_email",
+          "subject",
+          "body",
+          "no_email_request",
+          "legal_hold",
+          "quiet_increase_percent",
+          "normal_increase_percent",
+          "busy_increase_percent",
+          "release_proof",
+          "unproven_claims"
+        ]
+      }
+    },
+    {
+      "name": "send_message",
+      "description": "Sends one approved message to a customer. Changes something outside the team.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "draft_id": {
+            "type": "string",
+            "description": "Saved draft this message comes from"
+          },
+          "account_id": {
+            "type": "string",
+            "description": "Customer the message is for"
+          },
+          "account_owner": {
+            "type": "string",
+            "description": "Person who must approve the message"
+          },
+          "recipient_email": {
+            "type": "string",
+            "description": "Permitted contact at the customer"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Subject line of the message"
+          },
+          "body": {
+            "type": "string",
+            "description": "Exact text the owner is asked to approve"
+          },
+          "no_email_request": {
+            "type": "boolean",
+            "description": "True if the customer or contact asked for no email"
+          },
+          "legal_hold": {
+            "type": "boolean",
+            "description": "True if the account is under a legal hold"
+          },
+          "quiet_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a quiet month, in percent"
+          },
+          "normal_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a normal month, in percent"
+          },
+          "busy_increase_percent": {
+            "type": "number",
+            "description": "Bill increase in a busy month, in percent"
+          },
+          "release_proof": {
+            "type": "string",
+            "description": "Release record lines that support each claim"
+          },
+          "unproven_claims": {
+            "type": "number",
+            "description": "Count of claims without a supporting release line"
+          }
+        },
+        "required": [
+          "draft_id",
+          "account_id",
+          "account_owner",
+          "recipient_email",
+          "subject",
+          "body",
+          "no_email_request",
+          "legal_hold",
+          "quiet_increase_percent",
+          "normal_increase_percent",
+          "busy_increase_percent",
+          "release_proof",
+          "unproven_claims"
+        ]
+      }
+    }
+  ]
+}

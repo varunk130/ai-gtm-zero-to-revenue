@@ -1,0 +1,9 @@
+{
+  "name": "launch-desk",
+  "version": "1.0.0",
+  "description": "Turns shipped features into approved customer messages",
+  "license": "MIT",
+  "author": {
+    "name": "AI Software Factory"
+  }
+}

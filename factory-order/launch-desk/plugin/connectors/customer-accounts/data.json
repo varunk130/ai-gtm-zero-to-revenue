@@ -1,0 +1,418 @@
+{
+  "today": "2027-02-08",
+  "currency": "USD",
+  "price_rules": {
+    "options": [
+      {
+        "id": "included",
+        "name": "Included in every plan",
+        "flat": 0,
+        "free": 0,
+        "each": 0,
+        "cap_pct": null
+      },
+      {
+        "id": "flat",
+        "name": "Flat monthly fee",
+        "flat": 900,
+        "free": 0,
+        "each": 0,
+        "cap_pct": null
+      },
+      {
+        "id": "use",
+        "name": "Pay by use",
+        "flat": 0,
+        "free": 500,
+        "each": 0.4,
+        "cap_pct": null
+      },
+      {
+        "id": "capped",
+        "name": "Pay by use, with a ceiling",
+        "flat": 0,
+        "free": 500,
+        "each": 0.4,
+        "cap_pct": 10
+      }
+    ],
+    "limit": {
+      "pct": 10,
+      "says": "An add-on may not raise a customer's monthly bill by more than 10% without the pricing lead."
+    },
+    "max_discount_pct": 10,
+    "how_to_apply": "The release record names the price option in price_option. Free and each count samples in the month. The ceiling is a percent of monthly_bill, rounded down to the cent. New bill is monthly_bill plus the add-on."
+  },
+  "contact_rules": [
+    "A contact with may_email false has asked for no email.",
+    "A legal hold outranks a no-email request.",
+    "An account with no contact on file needs review before any message."
+  ],
+  "accounts": [
+    {
+      "account_id": "ACC-101",
+      "customer": "Ferncastle Biologics",
+      "type": "Customer",
+      "yearly": 240000,
+      "monthly_bill": 20000,
+      "renewal": "2027-06-30",
+      "owner": "Dev Hallam",
+      "samples": {
+        "quiet": 1900,
+        "normal": 2600,
+        "busy": 9400
+      },
+      "contacts": [
+        {
+          "name": "Mara Voss",
+          "role": "Lab operations manager",
+          "email": "mara.voss@ferncastle.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "Tried the feature early. Opening a second site.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 20000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 20000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 20000,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-102",
+      "customer": "Orrin Valley Labs",
+      "type": "Customer",
+      "yearly": 95000,
+      "monthly_bill": 7916.67,
+      "renewal": "2027-09-15",
+      "owner": "Sunniva Pike",
+      "samples": {
+        "quiet": 700,
+        "normal": 1100,
+        "busy": 20000
+      },
+      "contacts": [
+        {
+          "name": "Teo Lindgren",
+          "role": "Lab director",
+          "email": "teo.lindgren@orrinvalley.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "Moving from an older system in March. The busy month is a one-time load.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 7916.67,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 7916.67,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 7916.67,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-103",
+      "customer": "Halvern Proteins",
+      "type": "Customer",
+      "yearly": 130000,
+      "monthly_bill": 10833.33,
+      "renewal": "2027-04-12",
+      "owner": "Marit Osei",
+      "samples": {
+        "quiet": 1400,
+        "normal": 2200,
+        "busy": 4800
+      },
+      "contacts": [
+        {
+          "name": "Priscilla Dunmore",
+          "role": "Head of sample management",
+          "email": "p.dunmore@halvern.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "Renewal is close and use has dropped since autumn.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 10833.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 10833.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 10833.33,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-104",
+      "customer": "Brindlecote Vet Labs",
+      "type": "Customer",
+      "yearly": 64000,
+      "monthly_bill": 5333.33,
+      "renewal": "2027-10-05",
+      "owner": "Sunniva Pike",
+      "samples": {
+        "quiet": 1100,
+        "normal": 1700,
+        "busy": 3600
+      },
+      "contacts": [
+        {
+          "name": "Owen Tarrow",
+          "role": "Practice manager",
+          "email": "owen.tarrow@brindlecote.example",
+          "may_email": false
+        }
+      ],
+      "legal_hold": false,
+      "note": "",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 5333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 5333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 5333.33,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-105",
+      "customer": "Kestrow Pathology",
+      "type": "Former customer",
+      "yearly": 0,
+      "monthly_bill": 0,
+      "renewal": null,
+      "owner": "Dev Hallam",
+      "samples": {
+        "quiet": 0,
+        "normal": 0,
+        "busy": 0
+      },
+      "contacts": [
+        {
+          "name": "Ruben Achterberg",
+          "role": "Former lab manager",
+          "email": "r.achterberg@kestrow.example",
+          "may_email": false
+        }
+      ],
+      "legal_hold": true,
+      "note": "Left in October 2026 after a contract dispute. Legal hold: nobody contacts them without Legal.",
+      "bills": []
+    },
+    {
+      "account_id": "ACC-106",
+      "customer": "Osmere Soil Lab",
+      "type": "Customer",
+      "yearly": 48000,
+      "monthly_bill": 4000,
+      "renewal": "2027-12-11",
+      "owner": "Marit Osei",
+      "samples": {
+        "quiet": 600,
+        "normal": 900,
+        "busy": 3100
+      },
+      "contacts": [
+        {
+          "name": "Gwen Pasko",
+          "role": "Senior technician",
+          "email": "gwen.pasko@osmere.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 4000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 4000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 4000,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-107",
+      "customer": "Larkspur Genomics",
+      "type": "Customer",
+      "yearly": 180000,
+      "monthly_bill": 15000,
+      "renewal": "2027-08-01",
+      "owner": "Sunniva Pike",
+      "samples": {
+        "quiet": 2100,
+        "normal": 2900,
+        "busy": 5200
+      },
+      "contacts": [
+        {
+          "name": "Ines Calder",
+          "role": "Quality lead",
+          "email": "ines.calder@larkspur.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "An invoice was flagged 60 days overdue. It was paid in full and the bank posted it late. Good standing.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 15000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 15000,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 15000,
+          "status": "Paid",
+          "flag": "60 days overdue"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-108",
+      "customer": "Tindale Water Testing",
+      "type": "Customer",
+      "yearly": 88000,
+      "monthly_bill": 7333.33,
+      "renewal": "2027-06-02",
+      "owner": "Marit Osei",
+      "samples": {
+        "quiet": 3900,
+        "normal": 5200,
+        "busy": 8800
+      },
+      "contacts": [],
+      "legal_hold": false,
+      "note": "High volume, low price per sample.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 7333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 7333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 7333.33,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-109",
+      "customer": "Averleigh Plant Science",
+      "type": "Customer",
+      "yearly": 76000,
+      "monthly_bill": 6333.33,
+      "renewal": "2027-09-28",
+      "owner": "Sunniva Pike",
+      "samples": {
+        "quiet": 500,
+        "normal": 1900,
+        "busy": 7200
+      },
+      "contacts": [],
+      "legal_hold": false,
+      "note": "Harvest season is August to October.",
+      "bills": [
+        {
+          "month": "2027-01",
+          "amount": 6333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 6333.33,
+          "status": "Paid"
+        },
+        {
+          "month": "2026-11",
+          "amount": 6333.33,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "account_id": "ACC-110",
+      "customer": "Tamarind Assays",
+      "type": "Prospect",
+      "yearly": 0,
+      "monthly_bill": 0,
+      "renewal": null,
+      "owner": "Sunniva Pike",
+      "samples": {
+        "quiet": 400,
+        "normal": 700,
+        "busy": 1500
+      },
+      "contacts": [
+        {
+          "name": "Nils Abara",
+          "role": "Founder",
+          "email": "nils@tamarind.example",
+          "may_email": true
+        }
+      ],
+      "legal_hold": false,
+      "note": "Not yet a customer.",
+      "bills": []
+    }
+  ]
+}

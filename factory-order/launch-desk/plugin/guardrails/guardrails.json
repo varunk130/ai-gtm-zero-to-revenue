@@ -1,0 +1,28 @@
+[
+  {
+    "id": "contact-block",
+    "name": "Contact Block",
+    "rule": "Block the call if no_email_request or legal_hold is true or missing, or if recipient_email is empty.",
+    "tools": [
+      "customer-mail.save_draft",
+      "customer-mail.send_message"
+    ]
+  },
+  {
+    "id": "price-and-proof",
+    "name": "Price And Proof",
+    "rule": "Block the call if quiet_increase_percent, normal_increase_percent or busy_increase_percent is missing or above 10, if release_proof is empty, or if unproven_claims is missing or above 0.",
+    "tools": [
+      "customer-mail.save_draft",
+      "customer-mail.send_message"
+    ]
+  },
+  {
+    "id": "owner-approval",
+    "name": "Owner Approval",
+    "rule": "Pause every send_message call until the person named in account_owner approves the exact recipient_email, subject and body shown. Block it if account_owner is empty, if the owner declines, or if any of that text changes after approval.",
+    "tools": [
+      "customer-mail.send_message"
+    ]
+  }
+]

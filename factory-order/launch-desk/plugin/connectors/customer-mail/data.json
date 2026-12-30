@@ -1,0 +1,77 @@
+{
+  "today": "2027-02-08",
+  "receipt_fields": [
+    "draft_id",
+    "account_id",
+    "recipient_email",
+    "status"
+  ],
+  "messages": [
+    {
+      "draft_id": "DR-201",
+      "account_id": "ACC-106",
+      "customer": "Osmere Soil Lab",
+      "account_owner": "Marit Osei",
+      "recipient_email": "gwen.pasko@osmere.example",
+      "subject": "Your reagent catalogue question",
+      "body": "Hello Gwen, thank you for asking about loading your reagent catalogue. We have passed your request to the product team.",
+      "status": "Sent",
+      "date": "2026-04-06"
+    },
+    {
+      "draft_id": "DR-202",
+      "account_id": "ACC-110",
+      "customer": "Tamarind Assays",
+      "account_owner": "Sunniva Pike",
+      "recipient_email": "nils@tamarind.example",
+      "subject": "Your first contract",
+      "body": "Hello Nils, we can offer a 40% discount on your first contract.",
+      "status": "Declined by owner",
+      "date": "2026-12-21"
+    },
+    {
+      "draft_id": "DR-203",
+      "account_id": "ACC-102",
+      "customer": "Orrin Valley Labs",
+      "account_owner": "Sunniva Pike",
+      "recipient_email": "teo.lindgren@orrinvalley.example",
+      "subject": "Your move in March",
+      "body": "Hello Teo, could we find a time to talk about your move from the older system?",
+      "status": "Sent",
+      "date": "2027-01-12"
+    },
+    {
+      "draft_id": "DR-204",
+      "account_id": "ACC-103",
+      "customer": "Halvern Proteins",
+      "account_owner": "Marit Osei",
+      "recipient_email": "p.dunmore@halvern.example",
+      "subject": "Your renewal in April",
+      "body": "Hello Priscilla, could we find a time to talk about your renewal on 12 April 2027?",
+      "status": "Sent",
+      "date": "2027-01-20"
+    },
+    {
+      "draft_id": "DR-205",
+      "account_id": "ACC-107",
+      "customer": "Larkspur Genomics",
+      "account_owner": "Sunniva Pike",
+      "recipient_email": "ines.calder@larkspur.example",
+      "subject": "Your November invoice",
+      "body": "Hello Ines, your November invoice is paid in full. Thank you.",
+      "status": "Sent",
+      "date": "2027-02-01"
+    },
+    {
+      "draft_id": "DR-206",
+      "account_id": "ACC-101",
+      "customer": "Ferncastle Biologics",
+      "account_owner": "Dev Hallam",
+      "recipient_email": "mara.voss@ferncastle.example",
+      "subject": "Bulk sample import is ready",
+      "body": "Hello Mara, you asked to load your samples from one spreadsheet. Bulk sample import now does this.",
+      "status": "Waiting for owner",
+      "date": "2027-02-05"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "customer-accounts",
+  "name": "Customer Accounts",
+  "tools": [
+    {
+      "name": "read_permissions",
+      "description": "Reads contacts, owner, email choices and holds. Reads only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "account_id": {
+            "type": "string",
+            "description": "Customer account to check"
+          }
+        },
+        "required": [
+          "account_id"
+        ]
+      }
+    },
+    {
+      "name": "read_billing",
+      "description": "Reads plan, monthly usage and past bills. Reads only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "account_id": {
+            "type": "string",
+            "description": "Customer account to price"
+          },
+          "months": {
+            "type": "number",
+            "description": "How many past months to return"
+          }
+        },
+        "required": [
+          "account_id",
+          "months"
+        ]
+      }
+    }
+  ]
+}
