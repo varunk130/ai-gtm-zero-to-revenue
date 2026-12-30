@@ -1,0 +1,64 @@
+[
+ {
+  "id": "DL-51",
+  "customer": "Ferncastle Biologics",
+  "name": "Second site expansion",
+  "status": "Open",
+  "yearly": 600000
+ },
+ {
+  "id": "DL-44",
+  "customer": "Orrin Valley Labs",
+  "name": "Group-wide rollout",
+  "status": "Lost",
+  "yearly": 3500000,
+  "lost_because": "Parent company standardised on another system.",
+  "may_reopen": false
+ },
+ {
+  "id": "DL-57",
+  "customer": "Orrin Valley Labs",
+  "name": "Extra seats",
+  "status": "Open",
+  "yearly": 250000
+ },
+ {
+  "id": "DL-60",
+  "customer": "Quillmere Research",
+  "name": "Cold storage teams",
+  "status": "Open",
+  "yearly": 1900000
+ },
+ {
+  "id": "DL-62",
+  "customer": "Pellworth Foods Lab",
+  "name": "Quality team seats",
+  "status": "Open",
+  "yearly": 150000
+ },
+ {
+  "id": "DL-65",
+  "customer": "Tamarind Assays",
+  "name": "First contract",
+  "status": "Open",
+  "yearly": 400000
+ },
+ {
+  "id": "DL-38",
+  "customer": "Vantrell Diagnostics",
+  "name": "First contract",
+  "status": "Lost",
+  "yearly": 850000,
+  "lost_because": "We could not load their 400,000 existing samples from a spreadsheet.",
+  "may_reopen": true
+ },
+ {
+  "id": "DL-29",
+  "customer": "Kestrow Pathology",
+  "name": "Renewal",
+  "status": "Lost",
+  "yearly": 720000,
+  "lost_because": "Contract dispute.",
+  "may_reopen": false
+ }
+]

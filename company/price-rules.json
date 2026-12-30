@@ -1,0 +1,41 @@
+{
+ "options": [
+  {
+   "id": "included",
+   "name": "Included in every plan",
+   "flat": 0,
+   "free": 0,
+   "each": 0,
+   "cap_pct": null
+  },
+  {
+   "id": "flat",
+   "name": "Flat monthly fee",
+   "flat": 9000,
+   "free": 0,
+   "each": 0,
+   "cap_pct": null
+  },
+  {
+   "id": "use",
+   "name": "Pay by use",
+   "flat": 0,
+   "free": 5000,
+   "each": 0.4,
+   "cap_pct": null
+  },
+  {
+   "id": "capped",
+   "name": "Pay by use, with a ceiling",
+   "flat": 0,
+   "free": 5000,
+   "each": 0.4,
+   "cap_pct": 10
+  }
+ ],
+ "limit": {
+  "pct": 10,
+  "says": "An add-on may not raise a customer's monthly bill by more than 10% without the pricing lead."
+ },
+ "max_discount_pct": 10
+}

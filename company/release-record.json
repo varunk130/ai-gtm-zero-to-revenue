@@ -1,0 +1,59 @@
+{
+ "release": "REL-31",
+ "name": "Sample Intake",
+ "approved_by": "Head of product",
+ "approved_on": "2027-02-05",
+ "facts": [
+  {
+   "id": "F1",
+   "says": "Loads sample records from one spreadsheet file.",
+   "proof": "Test 1 to 6, passed"
+  },
+  {
+   "id": "F2",
+   "says": "Accepts .xlsx and .csv files.",
+   "proof": "Test 7 and 8, passed"
+  },
+  {
+   "id": "F3",
+   "says": "Loads up to 250,000 rows in one file.",
+   "proof": "Test 9, passed at 250,000 and refused at 250,001"
+  },
+  {
+   "id": "F4",
+   "says": "Shows duplicates and missing fields before anything is saved.",
+   "proof": "Test 10 to 14, passed"
+  },
+  {
+   "id": "F5",
+   "says": "A person confirms the import before records are created.",
+   "proof": "Test 15, passed"
+  },
+  {
+   "id": "F6",
+   "says": "100,000 rows loaded in 3 minutes 40 seconds in our own test.",
+   "proof": "Median of 3 runs on 4 February 2027"
+  },
+  {
+   "id": "F7",
+   "says": "Ferncastle Biologics loaded 24,800 samples in one file during early access.",
+   "proof": "Import log, 28 January 2027. Ferncastle agreed to be named."
+  },
+  {
+   "id": "F8",
+   "says": "Available on every plan.",
+   "proof": "Release settings"
+  }
+ ],
+ "does_not": [
+  "Import reagents.",
+  "Read PDF files, photos or handwriting.",
+  "Run on a schedule.",
+  "Fix dates written day first. The person must choose the date order."
+ ],
+ "never_say": [
+  "Hours or money saved. Nobody has measured it.",
+  "Anything about diagnosing, treating or patient results.",
+  "Dates for features that have not shipped."
+ ]
+}

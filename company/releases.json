@@ -1,0 +1,38 @@
+[
+ {
+  "id": "REL-31",
+  "name": "Sample Intake",
+  "shipped": "2027-02-05",
+  "summary": "Load many sample records from one spreadsheet."
+ },
+ {
+  "id": "REL-32",
+  "name": "Freezer map",
+  "shipped": "2027-02-05",
+  "summary": "See which freezer, shelf and box holds each sample."
+ },
+ {
+  "id": "REL-33",
+  "name": "Faster sample list",
+  "shipped": "2027-02-03",
+  "summary": "The sample list opens in under a second with 100,000 records."
+ },
+ {
+  "id": "REL-34",
+  "name": "New date picker",
+  "shipped": "2027-02-03",
+  "summary": "Pick a date range in two clicks."
+ },
+ {
+  "id": "REL-35",
+  "name": "Harvest report fix",
+  "shipped": "2027-02-01",
+  "summary": "Large reports no longer time out."
+ },
+ {
+  "id": "REL-36",
+  "name": "Renamed settings menu",
+  "shipped": "2027-02-01",
+  "summary": "Settings are grouped by team."
+ }
+]

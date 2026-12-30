@@ -1,0 +1,49 @@
+{
+ "company": "Helix Biosciences",
+ "sells": "Software that labs use to record and track samples",
+ "today": "2027-02-08",
+ "currency": "USD",
+ "made_up": true,
+ "people": [
+  {
+   "name": "Imogen Vance",
+   "role": "Product marketing lead"
+  },
+  {
+   "name": "Kofi Adair",
+   "role": "Pricing lead"
+  },
+  {
+   "name": "Rosalind Meeks",
+   "role": "Sales lead"
+  },
+  {
+   "name": "Dev Hallam",
+   "role": "Account owner"
+  },
+  {
+   "name": "Sunniva Pike",
+   "role": "Account owner"
+  },
+  {
+   "name": "Marit Osei",
+   "role": "Account owner"
+  },
+  {
+   "name": "Arlo Finch",
+   "role": "Customer success lead"
+  },
+  {
+   "name": "Petra Lindholm",
+   "role": "Revenue operations lead"
+  },
+  {
+   "name": "Noor Ellery",
+   "role": "Go-to-market lead"
+  },
+  {
+   "name": "Bram Castell",
+   "role": "Product lead"
+  }
+ ]
+}

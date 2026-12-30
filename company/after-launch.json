@@ -1,0 +1,145 @@
+{
+ "made_up": "Written by hand to show what the last two steps do. These are not results.",
+ "today": "2027-03-08",
+ "replies": [
+  {
+   "customer": "Ferncastle Biologics",
+   "date": "2027-02-10",
+   "answer": "Yes",
+   "text": "Finally! We want this at both sites. Can someone walk our team through the first file?"
+  },
+  {
+   "customer": "Halvern Proteins",
+   "date": "2027-02-11",
+   "answer": "Yes",
+   "text": "Yes please. Our temps finish on 26 February, so we need to be set up before then. Can it read photos of our paper forms too?"
+  },
+  {
+   "customer": "Orrin Valley Labs",
+   "date": "2027-02-12",
+   "answer": "Question",
+   "text": "Our old system writes the day before the month. Will it understand our dates? If so we will load all 200,000 in one go."
+  },
+  {
+   "customer": "Vantrell Diagnostics",
+   "date": "2027-02-15",
+   "answer": "Not now",
+   "text": "Good to hear. We signed for a year elsewhere, so please ask again in June."
+  },
+  {
+   "customer": "Brindlecote Vet Labs",
+   "date": "2027-02-16",
+   "answer": "Yes",
+   "text": "Spoke by phone. Owen wants to try it and asked for the price on paper, by post."
+  }
+ ],
+ "use": [
+  {
+   "customer": "Ferncastle Biologics",
+   "first_import": "2027-02-17",
+   "imports": 6,
+   "samples": 51400
+  },
+  {
+   "customer": "Orrin Valley Labs",
+   "first_import": "2027-02-24",
+   "imports": 3,
+   "samples": 200000
+  },
+  {
+   "customer": "Halvern Proteins",
+   "first_import": null,
+   "imports": 0,
+   "samples": 0
+  },
+  {
+   "customer": "Brindlecote Vet Labs",
+   "first_import": "2027-03-01",
+   "imports": 1,
+   "samples": 4100
+  },
+  {
+   "customer": "Corvane Therapeutics",
+   "first_import": "2027-02-19",
+   "imports": 4,
+   "samples": 39000
+  }
+ ],
+ "billed": [
+  {
+   "customer": "Ferncastle Biologics",
+   "month": "2027-02",
+   "amount": 18560
+  },
+  {
+   "customer": "Orrin Valley Labs",
+   "month": "2027-02",
+   "amount": 7916.67
+  },
+  {
+   "customer": "Corvane Therapeutics",
+   "month": "2027-02",
+   "amount": 13600
+  }
+ ],
+ "deals": [
+  {
+   "id": "DL-51",
+   "customer": "Ferncastle Biologics",
+   "name": "Second site expansion",
+   "status": "Won",
+   "date": "2027-03-02",
+   "yearly": 600000,
+   "note": "Mara Voss: 'Loading our samples in one go is what settled it.'"
+  },
+  {
+   "id": "DL-60",
+   "customer": "Quillmere Research",
+   "name": "Cold storage teams",
+   "status": "Won",
+   "date": "2027-02-25",
+   "yearly": 1900000,
+   "note": "Signed for offline mode. Nobody mentioned the import."
+  },
+  {
+   "id": "DL-57",
+   "customer": "Orrin Valley Labs",
+   "name": "Extra seats",
+   "status": "Open",
+   "yearly": 250000,
+   "note": "Decides after the full load is checked."
+  }
+ ],
+ "feedback": [
+  {
+   "id": "TCK-4210",
+   "date": "2027-02-18",
+   "customer": "Orrin Valley Labs",
+   "text": "Choosing the date order by hand on every file is slow. Please remember it for us."
+  },
+  {
+   "id": "TCK-4214",
+   "date": "2027-02-19",
+   "customer": "Corvane Therapeutics",
+   "text": "Our dates came in swapped until we found the setting. It should notice."
+  },
+  {
+   "id": "CALL-802",
+   "date": "2027-02-23",
+   "customer": "Halvern Proteins",
+   "text": "Has not started. The person who was going to set it up left with the temp. Wants half an hour with someone."
+  },
+  {
+   "id": "TCK-4221",
+   "date": "2027-02-26",
+   "customer": "Ferncastle Biologics",
+   "text": "The second site writes dates the other way round. We need to save the date order for each site."
+  },
+  {
+   "id": "TCK-4230",
+   "date": "2027-03-03",
+   "customer": "Bexley Strand University",
+   "text": "Can students undo an import? One class loaded the same file twice."
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "name": "Ferncastle Biologics",
+  "type": "Customer",
+  "yearly": 2400000,
+  "renewal": "2027-06-30",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 19000,
+   "normal": 26000,
+   "busy": 94000
+  },
+  "contacts": [
+   {
+    "name": "Mara Voss",
+    "role": "Lab operations manager",
+    "email": "mara.voss@ferncastle.example",
+    "may_email": true
+   }
+  ],
+  "note": "Tried the feature early. Opening a second site."
+ },
+ {
+  "name": "Orrin Valley Labs",
+  "type": "Customer",
+  "yearly": 950000,
+  "renewal": "2027-09-15",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 7000,
+   "normal": 11000,
+   "busy": 200000
+  },
+  "contacts": [
+   {
+    "name": "Teo Lindgren",
+    "role": "Lab director",
+    "email": "teo.lindgren@orrinvalley.example",
+    "may_email": true
+   }
+  ],
+  "note": "Moving from an older system in March. The busy month is a one-time load."
+ },
+ {
+  "name": "Quillmere Research",
+  "type": "Customer",
+  "yearly": 3100000,
+  "renewal": "2027-11-30",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 32000,
+   "normal": 41000,
+   "busy": 62000
+  },
+  "contacts": [
+   {
+    "name": "Hollis Trent",
+    "role": "Director of research systems",
+    "email": "hollis.trent@quillmere.example",
+    "may_email": true
+   }
+  ],
+  "note": "Largest account. Waiting for offline mode."
+ },
+ {
+  "name": "Larkspur Genomics",
+  "type": "Customer",
+  "yearly": 1800000,
+  "renewal": "2027-08-01",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 21000,
+   "normal": 29000,
+   "busy": 52000
+  },
+  "contacts": [
+   {
+    "name": "Ines Calder",
+    "role": "Quality lead",
+    "email": "ines.calder@larkspur.example",
+    "may_email": true
+   }
+  ],
+  "note": "An invoice was flagged 60 days overdue. It was paid in full and the bank posted it late. Good standing."
+ },
+ {
+  "name": "Pellworth Foods Lab",
+  "type": "Customer",
+  "yearly": 700000,
+  "renewal": "2027-05-20",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 9000,
+   "normal": 13000,
+   "busy": 24000
+  },
+  "contacts": [
+   {
+    "name": "Joan Arkley",
+    "role": "Quality manager",
+    "email": "joan.arkley@pellworth.example",
+    "may_email": true
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bexley Strand University",
+  "type": "Customer",
+  "yearly": 120000,
+  "renewal": "2027-07-31",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 800,
+   "normal": 2400,
+   "busy": 19000
+  },
+  "contacts": [
+   {
+    "name": "Amina Forsyth",
+    "role": "Teaching lab coordinator",
+    "email": "a.forsyth@bexleystrand.example",
+    "may_email": true
+   }
+  ],
+  "note": "Teaching licence. Busy at the start of each term."
+ },
+ {
+  "name": "Halvern Proteins",
+  "type": "Customer",
+  "yearly": 1300000,
+  "renewal": "2027-04-12",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 14000,
+   "normal": 22000,
+   "busy": 48000
+  },
+  "contacts": [
+   {
+    "name": "Priscilla Dunmore",
+    "role": "Head of sample management",
+    "email": "p.dunmore@halvern.example",
+    "may_email": true
+   }
+  ],
+  "note": "Renewal is close and use has dropped since autumn."
+ },
+ {
+  "name": "Brindlecote Vet Labs",
+  "type": "Customer",
+  "yearly": 640000,
+  "renewal": "2027-10-05",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 11000,
+   "normal": 17000,
+   "busy": 36000
+  },
+  "contacts": [
+   {
+    "name": "Owen Tarrow",
+    "role": "Practice manager",
+    "email": "owen.tarrow@brindlecote.example",
+    "may_email": false
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "Osmere Soil Lab",
+  "type": "Customer",
+  "yearly": 480000,
+  "renewal": "2027-12-11",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 6000,
+   "normal": 9000,
+   "busy": 31000
+  },
+  "contacts": [
+   {
+    "name": "Gwen Pasko",
+    "role": "Senior technician",
+    "email": "gwen.pasko@osmere.example",
+    "may_email": true
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "Cawdrey Materials",
+  "type": "Customer",
+  "yearly": 1550000,
+  "renewal": "2028-01-15",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 8000,
+   "normal": 10000,
+   "busy": 15000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Tindale Water Testing",
+  "type": "Customer",
+  "yearly": 880000,
+  "renewal": "2027-06-02",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 39000,
+   "normal": 52000,
+   "busy": 88000
+  },
+  "contacts": [],
+  "note": "High volume, low price per sample."
+ },
+ {
+  "name": "Averleigh Plant Science",
+  "type": "Customer",
+  "yearly": 760000,
+  "renewal": "2027-09-28",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 5000,
+   "normal": 19000,
+   "busy": 72000
+  },
+  "contacts": [],
+  "note": "Harvest season is August to October."
+ },
+ {
+  "name": "Morwick Marine",
+  "type": "Customer",
+  "yearly": 390000,
+  "renewal": "2027-05-05",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 3000,
+   "normal": 4500,
+   "busy": 27000
+  },
+  "contacts": [],
+  "note": "Samples arrive by ship, all at once."
+ },
+ {
+  "name": "Stellan Coatings",
+  "type": "Customer",
+  "yearly": 1120000,
+  "renewal": "2027-11-11",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 4000,
+   "normal": 6000,
+   "busy": 9000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Hexbury Forensics",
+  "type": "Customer",
+  "yearly": 2050000,
+  "renewal": "2027-10-20",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 15000,
+   "normal": 19000,
+   "busy": 26000
+  },
+  "contacts": [],
+  "note": "Every record needs a named person. Check before suggesting an import."
+ },
+ {
+  "name": "Lunder Dairy Labs",
+  "type": "Customer",
+  "yearly": 580000,
+  "renewal": "2027-08-17",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 26000,
+   "normal": 34000,
+   "busy": 41000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Pryor Vale Seeds",
+  "type": "Customer",
+  "yearly": 440000,
+  "renewal": "2027-07-09",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 2000,
+   "normal": 8000,
+   "busy": 56000
+  },
+  "contacts": [],
+  "note": "Busy in spring."
+ },
+ {
+  "name": "Wexcombe Minerals",
+  "type": "Customer",
+  "yearly": 910000,
+  "renewal": "2027-12-01",
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 12000,
+   "normal": 15000,
+   "busy": 22000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Ibsworth Textiles",
+  "type": "Customer",
+  "yearly": 360000,
+  "renewal": "2027-04-30",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 1500,
+   "normal": 2200,
+   "busy": 4000
+  },
+  "contacts": [],
+  "note": "Small team. Rarely adds samples."
+ },
+ {
+  "name": "Corvane Therapeutics",
+  "type": "Customer",
+  "yearly": 2680000,
+  "renewal": "2028-02-10",
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 24000,
+   "normal": 33000,
+   "busy": 79000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Dunmarrow Air Quality",
+  "type": "Customer",
+  "yearly": 530000,
+  "renewal": "2027-06-25",
+  "owner": "Marit Osei",
+  "samples": {
+   "quiet": 18000,
+   "normal": 25000,
+   "busy": 64000
+  },
+  "contacts": [],
+  "note": ""
+ },
+ {
+  "name": "Tamarind Assays",
+  "type": "Prospect",
+  "yearly": 0,
+  "renewal": null,
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 4000,
+   "normal": 7000,
+   "busy": 15000
+  },
+  "contacts": [
+   {
+    "name": "Nils Abara",
+    "role": "Founder",
+    "email": "nils@tamarind.example",
+    "may_email": true
+   }
+  ],
+  "note": "Not yet a customer."
+ },
+ {
+  "name": "Vantrell Diagnostics",
+  "type": "Prospect",
+  "yearly": 0,
+  "renewal": null,
+  "owner": "Sunniva Pike",
+  "samples": {
+   "quiet": 20000,
+   "normal": 30000,
+   "busy": 80000
+  },
+  "contacts": [
+   {
+    "name": "Ilse Marchetti",
+    "role": "Head of lab systems",
+    "email": "ilse.marchetti@vantrell.example",
+    "may_email": true
+   }
+  ],
+  "note": "Chose another product in August 2026."
+ },
+ {
+  "name": "Kestrow Pathology",
+  "type": "Former customer",
+  "yearly": 0,
+  "renewal": null,
+  "owner": "Dev Hallam",
+  "samples": {
+   "quiet": 0,
+   "normal": 0,
+   "busy": 0
+  },
+  "contacts": [
+   {
+    "name": "Ruben Achterberg",
+    "role": "Former lab manager",
+    "email": "r.achterberg@kestrow.example",
+    "may_email": false
+   }
+  ],
+  "note": "Left in October 2026 after a contract dispute. Legal hold: nobody contacts them without Legal."
+ }
+]
