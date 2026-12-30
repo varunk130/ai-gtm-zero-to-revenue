@@ -1,0 +1,12 @@
+{
+  "name": "zero-to-revenue",
+  "version": "1.0.0",
+  "description": "Go-to-market (GTM) agents that take a new product from an idea to revenue, with a person making every decision.",
+  "license": "MIT",
+  "author": { "name": "Varun Kulkarni" },
+  "mcpServers": {
+    "customer-records": { "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/gtm/connector.py", "customer-records"] },
+    "release-record": { "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/gtm/connector.py", "release-record"] },
+    "message-desk": { "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/gtm/connector.py", "message-desk"] }
+  }
+}
