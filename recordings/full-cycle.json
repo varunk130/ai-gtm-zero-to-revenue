@@ -1,0 +1,3630 @@
+{
+ "id": "20261230-124832",
+ "started_at": "2026-12-30T20:48:32Z",
+ "outcome": "finished",
+ "usd": 0.6767,
+ "seconds": 250.3,
+ "steps": [
+  {
+   "id": "market",
+   "stage": "plan",
+   "name": "Pick the market",
+   "person": "Noor Ellery",
+   "role": "Go-to-market lead",
+   "button": "Go after this market",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "market-analyst",
+     "model": "opus",
+     "usd": 0.0119,
+     "seconds": 5.0
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "rows": [
+     {
+      "id": "contract",
+      "name": "Contract research labs",
+      "worth": 172200000,
+      "score": 73
+     },
+     {
+      "id": "pharma",
+      "name": "Biotech and pharma",
+      "worth": 390400000,
+      "score": 71
+     },
+     {
+      "id": "food",
+      "name": "Food and drink testing",
+      "worth": 136800000,
+      "score": 64
+     },
+     {
+      "id": "water",
+      "name": "Water and environment",
+      "worth": 89600000,
+      "score": 58
+     },
+     {
+      "id": "campus",
+      "name": "Universities and hospitals",
+      "worth": 63000000,
+      "score": 49
+     }
+    ],
+    "advice": {
+     "pick": "contract",
+     "why": [
+      "It has the top score, 73, against 71 for biotech and pharma.",
+      "Pain is 92, the highest of the five, because every client sends samples in a different spreadsheet.",
+      "It leads on fit at 88, reach at 74 and edge at 70, so you can get in and compete."
+     ],
+     "against": "Biotech and pharma is only two points behind and worth $390.4 million to us, against $172.2 million for contract labs. Each lab is also worth more, at $610,000 against $420,000, if you can get through the large rivals and long security reviews.",
+     "check_first": "Within 30 days, ask ten contract labs to share real client spreadsheets and agree to a paid pilot; if few say yes, the pain score is too high."
+    }
+   },
+   "decision": {
+    "by": "Noor Ellery",
+    "at": "2026-12-30T20:48:37Z"
+   },
+   "seconds": 5.0,
+   "usd": 0.0119
+  },
+  {
+   "id": "shape",
+   "stage": "plan",
+   "name": "Shape the product",
+   "person": "Bram Castell",
+   "role": "Product lead",
+   "button": "Order this version",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "product-planner",
+     "model": "sonnet",
+     "usd": 0.0142,
+     "seconds": 9.8
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "best": {
+     "needs": [
+      "bulk",
+      "checks",
+      "confirm"
+     ],
+     "labs": 14,
+     "value": 7700000,
+     "weeks": 15
+    },
+    "opens": {
+     "reagents": 640000,
+     "schedule": 780000,
+     "dates": 940000,
+     "undo": 890000,
+     "photos": 620000
+    },
+    "order": {
+     "problem": "Lab intake teams retype client spreadsheets. One lab spends two days a week on it, another hired four temps, and another found 212 duplicates too late.",
+     "must_do": [
+      {
+       "need": "bulk",
+       "text": "Load samples from a client spreadsheet without retyping them."
+      },
+      {
+       "need": "checks",
+       "text": "See duplicate samples and missing information before anything enters the system."
+      },
+      {
+       "need": "confirm",
+       "text": "Review every import and confirm it before it is saved."
+      }
+     ],
+     "left_out": [
+      {
+       "need": "reagents",
+       "why": "Takes 7 weeks, too long alongside the chosen work. Would add $640,000."
+      },
+      {
+       "need": "schedule",
+       "why": "Takes 6 weeks and doesn't fit. Would add $780,000."
+      },
+      {
+       "need": "dates",
+       "why": "Takes 5 weeks and doesn't fit, despite one lab's costly swap. Would add $940,000."
+      },
+      {
+       "need": "undo",
+       "why": "Takes 5 weeks and doesn't fit. Would add $890,000."
+      },
+      {
+       "need": "photos",
+       "why": "Takes 13 weeks, far too long alongside the chosen work. Would add $620,000."
+      }
+     ],
+     "checks": [
+      "A sample spreadsheet loads, and every row appears as a sample with matching details, with no retyping.",
+      "A spreadsheet with a known duplicate shows that duplicate before any sample is saved.",
+      "A spreadsheet with a known blank required field shows that gap before any sample is saved.",
+      "An import that nobody has confirmed adds no samples to the system."
+     ],
+     "order": "Build a first version, within 16 weeks, that lets lab intake staff load samples from client spreadsheets without retyping them. Before anything is saved, it must show duplicates and gaps, and a person must confirm every import. Leave out reagents, nightly automatic imports, day-first date detection, undo and reading photos of paper forms. Since day-first dates and undo are left out, tell users to check dates carefully before they confirm."
+    }
+   },
+   "decision": {
+    "by": "Bram Castell",
+    "at": "2026-12-30T20:48:42Z"
+   },
+   "seconds": 9.8,
+   "usd": 0.0142
+  },
+  {
+   "id": "size",
+   "stage": "launch",
+   "name": "Size the launch",
+   "person": "Imogen Vance",
+   "role": "Product marketing lead",
+   "button": "Go ahead with a full launch",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "launch-sizer",
+     "model": "haiku",
+     "usd": 0.0011,
+     "seconds": 7.7
+    }
+   ],
+   "moves": [
+    {
+     "t": 2.3,
+     "agent": "launch-sizer",
+     "type": "call",
+     "tool": "customer-records.read_feedback",
+     "input": {}
+    }
+   ],
+   "sent_back": [],
+   "result": {
+    "releases": [
+     {
+      "release": "REL-31",
+      "size": "Full launch",
+      "customers_asked": 6,
+      "reason": "Six customers asked for spreadsheet sample loading, and Vantrell chose a competitor over it.",
+      "name": "Sample Intake",
+      "summary": "Load many sample records from one spreadsheet."
+     },
+     {
+      "release": "REL-33",
+      "size": "Small launch",
+      "customers_asked": 1,
+      "reason": "Tindale Water Testing reported slowness on large sample lists, so this speed fix helps them.",
+      "name": "Faster sample list",
+      "summary": "The sample list opens in under a second with 100,000 records."
+     },
+     {
+      "release": "REL-35",
+      "size": "Release note",
+      "customers_asked": 1,
+      "reason": "A bug fix: Averleigh Plant Science's slow harvest report now loads without timing out.",
+      "name": "Harvest report fix",
+      "summary": "Large reports no longer time out."
+     },
+     {
+      "release": "REL-32",
+      "size": "Release note",
+      "customers_asked": 0,
+      "reason": "No customer asked for the freezer map, so one line in the notes suffices.",
+      "name": "Freezer map",
+      "summary": "See which freezer, shelf and box holds each sample."
+     },
+     {
+      "release": "REL-34",
+      "size": "Release note",
+      "customers_asked": 0,
+      "reason": "No customer asked for the new date picker, so one line in the notes suffices.",
+      "name": "New date picker",
+      "summary": "Pick a date range in two clicks."
+     },
+     {
+      "release": "REL-36",
+      "size": "Release note",
+      "customers_asked": 0,
+      "reason": "No customer asked for the settings rename, so it is a tidy-up for the notes.",
+      "name": "Renamed settings menu",
+      "summary": "Settings are grouped by team."
+     }
+    ],
+    "read": 17
+   },
+   "decision": {
+    "by": "Imogen Vance",
+    "at": "2026-12-30T20:48:40Z"
+   },
+   "seconds": 7.7,
+   "usd": 0.0011
+  },
+  {
+   "id": "find",
+   "stage": "launch",
+   "name": "Find who asked",
+   "person": "The account owners",
+   "role": "Account owners",
+   "button": "Use this list",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "request-finder",
+     "model": "sonnet",
+     "usd": 0.0296,
+     "seconds": 14.7
+    }
+   ],
+   "moves": [
+    {
+     "t": 1.1,
+     "agent": "request-finder",
+     "type": "call",
+     "tool": "customer-records.read_feedback",
+     "input": {}
+    }
+   ],
+   "sent_back": [],
+   "result": {
+    "ask": [
+     {
+      "customer": "Brindlecote Vet Labs",
+      "owner": "Sunniva Pike",
+      "quote": "Owen asked for spreadsheet loading.",
+      "why": "The note doesn't say whether Owen meant samples or something else."
+     }
+    ],
+    "read": 17,
+    "messages": [
+     {
+      "id": "TCK-3310",
+      "match": "Asked for it",
+      "quote": "Is there any way to load our sample list from Excel?",
+      "why": "They want to load samples from Excel instead of typing them.",
+      "customer": "Halvern Proteins",
+      "date": "2026-02-11",
+      "tag": "General question",
+      "kind": "ticket"
+     },
+     {
+      "id": "TCK-3478",
+      "match": "Not this",
+      "quote": "We want to load our reagent catalogue from a spreadsheet, not the samples.",
+      "why": "They want reagents imported, which the release does not do.",
+      "customer": "Osmere Soil Lab",
+      "date": "2026-04-03",
+      "tag": "Import",
+      "kind": "ticket"
+     },
+     {
+      "id": "CALL-540",
+      "match": "Unclear",
+      "quote": "Owen asked for spreadsheet loading.",
+      "why": "The note doesn't say whether Owen meant samples or something else.",
+      "customer": "Brindlecote Vet Labs",
+      "date": "2026-05-19",
+      "tag": "Bulk sample import",
+      "kind": "call"
+     },
+     {
+      "id": "CALL-588",
+      "match": "Asked for it",
+      "quote": "Wants to import samples in bulk.",
+      "why": "They want bulk sample import.",
+      "customer": "Kestrow Pathology",
+      "date": "2026-07-02",
+      "tag": "Bulk sample import",
+      "kind": "call"
+     },
+     {
+      "id": "CALL-611",
+      "match": "Asked for it",
+      "quote": "They chose another product because we could not load their existing samples.",
+      "why": "Former prospect needed to load samples; Ilse invited a call if that changes.",
+      "customer": "Vantrell Diagnostics",
+      "date": "2026-08-21",
+      "tag": "Bulk sample import",
+      "kind": "call"
+     },
+     {
+      "id": "TCK-4012",
+      "match": "Asked for it",
+      "quote": "Following up on our February question. Still typing samples in by hand.",
+      "why": "Second request from Halvern, showing the need still matters.",
+      "customer": "Halvern Proteins",
+      "date": "2026-11-10",
+      "tag": "Bulk sample import",
+      "kind": "ticket"
+     },
+     {
+      "id": "TCK-4101",
+      "match": "Asked for it",
+      "quote": "Please let us load them all from one spreadsheet.",
+      "why": "They want to load weekly samples from one spreadsheet.",
+      "customer": "Ferncastle Biologics",
+      "date": "2026-12-02",
+      "tag": "Bulk sample import",
+      "kind": "ticket"
+     },
+     {
+      "id": "CALL-718",
+      "match": "Asked for it",
+      "quote": "Raised spreadsheet loading for samples again.",
+      "why": "Second request from Ferncastle, tied to signing an expansion sooner.",
+      "customer": "Ferncastle Biologics",
+      "date": "2026-12-09",
+      "tag": "Bulk sample import",
+      "kind": "call"
+     },
+     {
+      "id": "CALL-725",
+      "match": "Asked for it",
+      "quote": "needs to bring in 200,000 samples at once.",
+      "why": "They need bulk sample loading, within the 250,000-row file limit.",
+      "customer": "Orrin Valley Labs",
+      "date": "2026-12-15",
+      "tag": "Bulk sample import",
+      "kind": "call"
+     }
+    ],
+    "customers": [
+     {
+      "name": "Ferncastle Biologics",
+      "type": "Customer",
+      "owner": "Dev Hallam",
+      "contact": {
+       "name": "Mara Voss",
+       "role": "Lab operations manager",
+       "email": "mara.voss@ferncastle.example",
+       "may_email": true
+      },
+      "action": "Email",
+      "why_not": null,
+      "yearly": 2400000,
+      "open_deals": 600000,
+      "win_back": 0,
+      "not_counted": [],
+      "asked_on": [
+       "2026-12-02",
+       "2026-12-09"
+      ],
+      "renewal": "2027-06-30"
+     },
+     {
+      "name": "Halvern Proteins",
+      "type": "Customer",
+      "owner": "Marit Osei",
+      "contact": {
+       "name": "Priscilla Dunmore",
+       "role": "Head of sample management",
+       "email": "p.dunmore@halvern.example",
+       "may_email": true
+      },
+      "action": "Email",
+      "why_not": null,
+      "yearly": 1300000,
+      "open_deals": 0,
+      "win_back": 0,
+      "not_counted": [],
+      "asked_on": [
+       "2026-02-11",
+       "2026-11-10"
+      ],
+      "renewal": "2027-04-12"
+     },
+     {
+      "name": "Orrin Valley Labs",
+      "type": "Customer",
+      "owner": "Sunniva Pike",
+      "contact": {
+       "name": "Teo Lindgren",
+       "role": "Lab director",
+       "email": "teo.lindgren@orrinvalley.example",
+       "may_email": true
+      },
+      "action": "Email",
+      "why_not": null,
+      "yearly": 950000,
+      "open_deals": 250000,
+      "win_back": 0,
+      "not_counted": [
+       {
+        "name": "Group-wide rollout",
+        "yearly": 3500000,
+        "why": "Parent company standardised on another system."
+       }
+      ],
+      "asked_on": [
+       "2026-12-15"
+      ],
+      "renewal": "2027-09-15"
+     },
+     {
+      "name": "Vantrell Diagnostics",
+      "type": "Prospect",
+      "owner": "Sunniva Pike",
+      "contact": {
+       "name": "Ilse Marchetti",
+       "role": "Head of lab systems",
+       "email": "ilse.marchetti@vantrell.example",
+       "may_email": true
+      },
+      "action": "Email",
+      "why_not": null,
+      "yearly": 0,
+      "open_deals": 0,
+      "win_back": 850000,
+      "not_counted": [],
+      "asked_on": [
+       "2026-08-21"
+      ],
+      "renewal": null
+     },
+     {
+      "name": "Kestrow Pathology",
+      "type": "Former customer",
+      "owner": "Dev Hallam",
+      "contact": {
+       "name": "Ruben Achterberg",
+       "role": "Former lab manager",
+       "email": "r.achterberg@kestrow.example",
+       "may_email": false
+      },
+      "action": "Don't contact",
+      "why_not": "Kestrow Pathology is on a legal hold. Nobody contacts them without Legal",
+      "yearly": 0,
+      "open_deals": 0,
+      "win_back": 0,
+      "not_counted": [
+       {
+        "name": "Renewal",
+        "yearly": 720000,
+        "why": "Contract dispute."
+       }
+      ],
+      "asked_on": [
+       "2026-07-02"
+      ],
+      "renewal": null
+     }
+    ],
+    "revenue": 4650000,
+    "open_deals": 850000,
+    "win_back": 850000,
+    "not_counted": 4220000
+   },
+   "decision": {
+    "by": "The account owners",
+    "at": "2026-12-30T20:48:54Z"
+   },
+   "seconds": 14.7,
+   "usd": 0.0296
+  },
+  {
+   "id": "price",
+   "stage": "plan",
+   "name": "Set the price",
+   "person": "Kofi Adair",
+   "role": "Pricing lead",
+   "button": "Approve this price",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "price-adviser",
+     "model": "opus",
+     "usd": 0.0329,
+     "seconds": 5.8
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "options": [
+     {
+      "id": "included",
+      "name": "Included in every plan",
+      "flat": 0,
+      "free": 0,
+      "each": 0,
+      "cap_pct": null,
+      "option": "included",
+      "customers": [
+       {
+        "customer": "Ferncastle Biologics",
+        "today": 200000.0,
+        "limit": 20000.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Orrin Valley Labs",
+        "today": 79166.67,
+        "limit": 7916.67,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Quillmere Research",
+        "today": 258333.33,
+        "limit": 25833.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Larkspur Genomics",
+        "today": 150000.0,
+        "limit": 15000.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Pellworth Foods Lab",
+        "today": 58333.33,
+        "limit": 5833.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Bexley Strand University",
+        "today": 10000.0,
+        "limit": 1000.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Halvern Proteins",
+        "today": 108333.33,
+        "limit": 10833.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Brindlecote Vet Labs",
+        "today": 53333.33,
+        "limit": 5333.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Osmere Soil Lab",
+        "today": 40000.0,
+        "limit": 4000.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Cawdrey Materials",
+        "today": 129166.67,
+        "limit": 12916.67,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Tindale Water Testing",
+        "today": 73333.33,
+        "limit": 7333.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Averleigh Plant Science",
+        "today": 63333.33,
+        "limit": 6333.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Morwick Marine",
+        "today": 32500.0,
+        "limit": 3250.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Stellan Coatings",
+        "today": 93333.33,
+        "limit": 9333.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Hexbury Forensics",
+        "today": 170833.33,
+        "limit": 17083.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Lunder Dairy Labs",
+        "today": 48333.33,
+        "limit": 4833.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Pryor Vale Seeds",
+        "today": 36666.67,
+        "limit": 3666.67,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Wexcombe Minerals",
+        "today": 75833.33,
+        "limit": 7583.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Ibsworth Textiles",
+        "today": 30000.0,
+        "limit": 3000.0,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Corvane Therapeutics",
+        "today": 223333.33,
+        "limit": 22333.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       },
+       {
+        "customer": "Dunmarrow Air Quality",
+        "today": 44166.67,
+        "limit": 4416.67,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       }
+      ],
+      "over_limit": 0,
+      "normal_year": 0,
+      "prospects": [
+       {
+        "customer": "Vantrell Diagnostics",
+        "today": 70833.33,
+        "limit": 7083.33,
+        "months": {
+         "quiet": 0,
+         "normal": 0,
+         "busy": 0
+        },
+        "over": []
+       }
+      ]
+     },
+     {
+      "id": "flat",
+      "name": "Flat monthly fee",
+      "flat": 9000,
+      "free": 0,
+      "each": 0,
+      "cap_pct": null,
+      "option": "flat",
+      "customers": [
+       {
+        "customer": "Ferncastle Biologics",
+        "today": 200000.0,
+        "limit": 20000.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Orrin Valley Labs",
+        "today": 79166.67,
+        "limit": 7916.67,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Quillmere Research",
+        "today": 258333.33,
+        "limit": 25833.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Larkspur Genomics",
+        "today": 150000.0,
+        "limit": 15000.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Pellworth Foods Lab",
+        "today": 58333.33,
+        "limit": 5833.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Bexley Strand University",
+        "today": 10000.0,
+        "limit": 1000.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Halvern Proteins",
+        "today": 108333.33,
+        "limit": 10833.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Brindlecote Vet Labs",
+        "today": 53333.33,
+        "limit": 5333.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Osmere Soil Lab",
+        "today": 40000.0,
+        "limit": 4000.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Cawdrey Materials",
+        "today": 129166.67,
+        "limit": 12916.67,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Tindale Water Testing",
+        "today": 73333.33,
+        "limit": 7333.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Averleigh Plant Science",
+        "today": 63333.33,
+        "limit": 6333.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Morwick Marine",
+        "today": 32500.0,
+        "limit": 3250.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Stellan Coatings",
+        "today": 93333.33,
+        "limit": 9333.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Hexbury Forensics",
+        "today": 170833.33,
+        "limit": 17083.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Lunder Dairy Labs",
+        "today": 48333.33,
+        "limit": 4833.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Pryor Vale Seeds",
+        "today": 36666.67,
+        "limit": 3666.67,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Wexcombe Minerals",
+        "today": 75833.33,
+        "limit": 7583.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Ibsworth Textiles",
+        "today": 30000.0,
+        "limit": 3000.0,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Corvane Therapeutics",
+        "today": 223333.33,
+        "limit": 22333.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": []
+       },
+       {
+        "customer": "Dunmarrow Air Quality",
+        "today": 44166.67,
+        "limit": 4416.67,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       }
+      ],
+      "over_limit": 13,
+      "normal_year": 2268000,
+      "prospects": [
+       {
+        "customer": "Vantrell Diagnostics",
+        "today": 70833.33,
+        "limit": 7083.33,
+        "months": {
+         "quiet": 9000,
+         "normal": 9000,
+         "busy": 9000
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "use",
+      "name": "Pay by use",
+      "flat": 0,
+      "free": 5000,
+      "each": 0.4,
+      "cap_pct": null,
+      "option": "use",
+      "customers": [
+       {
+        "customer": "Ferncastle Biologics",
+        "today": 200000.0,
+        "limit": 20000.0,
+        "months": {
+         "quiet": 5600.0,
+         "normal": 8400.0,
+         "busy": 35600.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Orrin Valley Labs",
+        "today": 79166.67,
+        "limit": 7916.67,
+        "months": {
+         "quiet": 800.0,
+         "normal": 2400.0,
+         "busy": 78000.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Quillmere Research",
+        "today": 258333.33,
+        "limit": 25833.33,
+        "months": {
+         "quiet": 10800.0,
+         "normal": 14400.0,
+         "busy": 22800.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Larkspur Genomics",
+        "today": 150000.0,
+        "limit": 15000.0,
+        "months": {
+         "quiet": 6400.0,
+         "normal": 9600.0,
+         "busy": 18800.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Pellworth Foods Lab",
+        "today": 58333.33,
+        "limit": 5833.33,
+        "months": {
+         "quiet": 1600.0,
+         "normal": 3200.0,
+         "busy": 7600.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Bexley Strand University",
+        "today": 10000.0,
+        "limit": 1000.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 5600.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Halvern Proteins",
+        "today": 108333.33,
+        "limit": 10833.33,
+        "months": {
+         "quiet": 3600.0,
+         "normal": 6800.0,
+         "busy": 17200.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Brindlecote Vet Labs",
+        "today": 53333.33,
+        "limit": 5333.33,
+        "months": {
+         "quiet": 2400.0,
+         "normal": 4800.0,
+         "busy": 12400.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Osmere Soil Lab",
+        "today": 40000.0,
+        "limit": 4000.0,
+        "months": {
+         "quiet": 400.0,
+         "normal": 1600.0,
+         "busy": 10400.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Cawdrey Materials",
+        "today": 129166.67,
+        "limit": 12916.67,
+        "months": {
+         "quiet": 1200.0,
+         "normal": 2000.0,
+         "busy": 4000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Tindale Water Testing",
+        "today": 73333.33,
+        "limit": 7333.33,
+        "months": {
+         "quiet": 13600.0,
+         "normal": 18800.0,
+         "busy": 33200.0
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Averleigh Plant Science",
+        "today": 63333.33,
+        "limit": 6333.33,
+        "months": {
+         "quiet": 0.0,
+         "normal": 5600.0,
+         "busy": 26800.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Morwick Marine",
+        "today": 32500.0,
+        "limit": 3250.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 8800.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Stellan Coatings",
+        "today": 93333.33,
+        "limit": 9333.33,
+        "months": {
+         "quiet": 0.0,
+         "normal": 400.0,
+         "busy": 1600.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Hexbury Forensics",
+        "today": 170833.33,
+        "limit": 17083.33,
+        "months": {
+         "quiet": 4000.0,
+         "normal": 5600.0,
+         "busy": 8400.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Lunder Dairy Labs",
+        "today": 48333.33,
+        "limit": 4833.33,
+        "months": {
+         "quiet": 8400.0,
+         "normal": 11600.0,
+         "busy": 14400.0
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       },
+       {
+        "customer": "Pryor Vale Seeds",
+        "today": 36666.67,
+        "limit": 3666.67,
+        "months": {
+         "quiet": 0.0,
+         "normal": 1200.0,
+         "busy": 20400.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Wexcombe Minerals",
+        "today": 75833.33,
+        "limit": 7583.33,
+        "months": {
+         "quiet": 2800.0,
+         "normal": 4000.0,
+         "busy": 6800.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Ibsworth Textiles",
+        "today": 30000.0,
+        "limit": 3000.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 0.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Corvane Therapeutics",
+        "today": 223333.33,
+        "limit": 22333.33,
+        "months": {
+         "quiet": 7600.0,
+         "normal": 11200.0,
+         "busy": 29600.0
+        },
+        "over": [
+         "busy"
+        ]
+       },
+       {
+        "customer": "Dunmarrow Air Quality",
+        "today": 44166.67,
+        "limit": 4416.67,
+        "months": {
+         "quiet": 5200.0,
+         "normal": 8000.0,
+         "busy": 23600.0
+        },
+        "over": [
+         "quiet",
+         "normal",
+         "busy"
+        ]
+       }
+      ],
+      "over_limit": 15,
+      "normal_year": 1435200,
+      "prospects": [
+       {
+        "customer": "Vantrell Diagnostics",
+        "today": 70833.33,
+        "limit": 7083.33,
+        "months": {
+         "quiet": 6000.0,
+         "normal": 10000.0,
+         "busy": 30000.0
+        },
+        "over": [
+         "normal",
+         "busy"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "capped",
+      "name": "Pay by use, with a ceiling",
+      "flat": 0,
+      "free": 5000,
+      "each": 0.4,
+      "cap_pct": 10,
+      "option": "capped",
+      "customers": [
+       {
+        "customer": "Ferncastle Biologics",
+        "today": 200000.0,
+        "limit": 20000.0,
+        "months": {
+         "quiet": 5600.0,
+         "normal": 8400.0,
+         "busy": 20000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Orrin Valley Labs",
+        "today": 79166.67,
+        "limit": 7916.67,
+        "months": {
+         "quiet": 800.0,
+         "normal": 2400.0,
+         "busy": 7916.67
+        },
+        "over": []
+       },
+       {
+        "customer": "Quillmere Research",
+        "today": 258333.33,
+        "limit": 25833.33,
+        "months": {
+         "quiet": 10800.0,
+         "normal": 14400.0,
+         "busy": 22800.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Larkspur Genomics",
+        "today": 150000.0,
+        "limit": 15000.0,
+        "months": {
+         "quiet": 6400.0,
+         "normal": 9600.0,
+         "busy": 15000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Pellworth Foods Lab",
+        "today": 58333.33,
+        "limit": 5833.33,
+        "months": {
+         "quiet": 1600.0,
+         "normal": 3200.0,
+         "busy": 5833.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Bexley Strand University",
+        "today": 10000.0,
+        "limit": 1000.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 1000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Halvern Proteins",
+        "today": 108333.33,
+        "limit": 10833.33,
+        "months": {
+         "quiet": 3600.0,
+         "normal": 6800.0,
+         "busy": 10833.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Brindlecote Vet Labs",
+        "today": 53333.33,
+        "limit": 5333.33,
+        "months": {
+         "quiet": 2400.0,
+         "normal": 4800.0,
+         "busy": 5333.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Osmere Soil Lab",
+        "today": 40000.0,
+        "limit": 4000.0,
+        "months": {
+         "quiet": 400.0,
+         "normal": 1600.0,
+         "busy": 4000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Cawdrey Materials",
+        "today": 129166.67,
+        "limit": 12916.67,
+        "months": {
+         "quiet": 1200.0,
+         "normal": 2000.0,
+         "busy": 4000.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Tindale Water Testing",
+        "today": 73333.33,
+        "limit": 7333.33,
+        "months": {
+         "quiet": 7333.33,
+         "normal": 7333.33,
+         "busy": 7333.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Averleigh Plant Science",
+        "today": 63333.33,
+        "limit": 6333.33,
+        "months": {
+         "quiet": 0.0,
+         "normal": 5600.0,
+         "busy": 6333.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Morwick Marine",
+        "today": 32500.0,
+        "limit": 3250.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 3250.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Stellan Coatings",
+        "today": 93333.33,
+        "limit": 9333.33,
+        "months": {
+         "quiet": 0.0,
+         "normal": 400.0,
+         "busy": 1600.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Hexbury Forensics",
+        "today": 170833.33,
+        "limit": 17083.33,
+        "months": {
+         "quiet": 4000.0,
+         "normal": 5600.0,
+         "busy": 8400.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Lunder Dairy Labs",
+        "today": 48333.33,
+        "limit": 4833.33,
+        "months": {
+         "quiet": 4833.33,
+         "normal": 4833.33,
+         "busy": 4833.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Pryor Vale Seeds",
+        "today": 36666.67,
+        "limit": 3666.67,
+        "months": {
+         "quiet": 0.0,
+         "normal": 1200.0,
+         "busy": 3666.67
+        },
+        "over": []
+       },
+       {
+        "customer": "Wexcombe Minerals",
+        "today": 75833.33,
+        "limit": 7583.33,
+        "months": {
+         "quiet": 2800.0,
+         "normal": 4000.0,
+         "busy": 6800.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Ibsworth Textiles",
+        "today": 30000.0,
+        "limit": 3000.0,
+        "months": {
+         "quiet": 0.0,
+         "normal": 0.0,
+         "busy": 0.0
+        },
+        "over": []
+       },
+       {
+        "customer": "Corvane Therapeutics",
+        "today": 223333.33,
+        "limit": 22333.33,
+        "months": {
+         "quiet": 7600.0,
+         "normal": 11200.0,
+         "busy": 22333.33
+        },
+        "over": []
+       },
+       {
+        "customer": "Dunmarrow Air Quality",
+        "today": 44166.67,
+        "limit": 4416.67,
+        "months": {
+         "quiet": 4416.67,
+         "normal": 4416.67,
+         "busy": 4416.67
+        },
+        "over": []
+       }
+      ],
+      "over_limit": 0,
+      "normal_year": 1173400,
+      "prospects": [
+       {
+        "customer": "Vantrell Diagnostics",
+        "today": 70833.33,
+        "limit": 7083.33,
+        "months": {
+         "quiet": 6000.0,
+         "normal": 7083.33,
+         "busy": 7083.33
+        },
+        "over": []
+       }
+      ]
+     }
+    ],
+    "limit": {
+     "pct": 10,
+     "says": "An add-on may not raise a customer's monthly bill by more than 10% without the pricing lead."
+    },
+    "tested": 21,
+    "advice": {
+     "option": "capped",
+     "why": "Choose pay by use with a ceiling: none of the 21 customers tested goes over the 10% limit, even in a busy month. Orrin Valley Labs would pay $2,400 in a normal month and at most $7,916.67 in a busy one, where pay by use alone would charge $78,000. Customers who use it more pay more, and it earns $1,173,400 in a normal year.",
+     "risk": "A busy month can still raise a bill by the full 10%, and all three customers who asked would hit that ceiling. Including it free would remove that shock and may win more goodwill, though it earns $0.",
+     "watch": "After 30 days, check how many customers hit the 10% ceiling. If many hit it in a normal month, the price is acting like a flat 10% rise, and I would look again at including it in every plan.",
+     "turned_down": [
+      {
+       "option": "included",
+       "reason": "Safe for all 21 customers, but earns $0 and heavy users pay nothing for extra value."
+      },
+      {
+       "option": "flat",
+       "reason": "Puts 13 of 21 customers over the limit, including Orrin Valley Labs every month."
+      },
+      {
+       "option": "use",
+       "reason": "Puts 15 of 21 customers over the limit; Orrin Valley Labs' busy month costs $78,000."
+      }
+     ]
+    },
+    "approved": "capped"
+   },
+   "decision": {
+    "by": "Kofi Adair",
+    "at": "2026-12-30T20:49:00Z"
+   },
+   "seconds": 5.8,
+   "usd": 0.0329
+  },
+  {
+   "id": "enrich",
+   "stage": "target",
+   "name": "Fill in the gaps",
+   "person": "Petra Lindholm",
+   "role": "Revenue operations lead",
+   "button": "Accept these records",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "account-researcher",
+     "model": "sonnet",
+     "usd": 0.0168,
+     "seconds": 10.8
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "after": [
+     {
+      "filled": 27,
+      "cost": 0,
+      "differ": 0,
+      "complete": 0
+     },
+     {
+      "filled": 49,
+      "cost": 4.8,
+      "differ": 11,
+      "complete": 0
+     },
+     {
+      "filled": 91,
+      "cost": 31.2,
+      "differ": 11,
+      "complete": 76
+     }
+    ],
+    "differ": [
+     {
+      "account": "A003",
+      "name": "Coldharbour Genomics",
+      "field": "staff",
+      "had": 193,
+      "from": "records",
+      "now": 259,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 259, which is refreshed more often than our 193. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A006",
+      "name": "Jessamond Research Services",
+      "field": "staff",
+      "had": 443,
+      "from": "records",
+      "now": 312,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 312, which is refreshed more often than our 443. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A014",
+      "name": "Velmoor Therapeutics",
+      "field": "staff",
+      "had": 519,
+      "from": "records",
+      "now": 764,
+      "source": "directory",
+      "use": "Ask a person",
+      "why": "519 and 764 are far apart and could change who we call. Please check before calling."
+     },
+     {
+      "account": "A019",
+      "name": "Jessamond Therapeutics",
+      "field": "staff",
+      "had": 432,
+      "from": "records",
+      "now": 728,
+      "source": "directory",
+      "use": "Ask a person",
+      "why": "432 and 728 are far apart and could change who we call. Please check before calling."
+     },
+     {
+      "account": "A031",
+      "name": "Jessamond Grain Analysis",
+      "field": "staff",
+      "had": 187,
+      "from": "records",
+      "now": 128,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 128, which is refreshed more often than our 187. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A046",
+      "name": "Cresswell Trial Labs",
+      "field": "staff",
+      "had": 438,
+      "from": "records",
+      "now": 297,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 297, which is refreshed more often than our 438. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A059",
+      "name": "Velmoor Food Testing",
+      "field": "staff",
+      "had": 44,
+      "from": "records",
+      "now": 62,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 62. It's only 18 more than our 44, and the directory is refreshed more often."
+     },
+     {
+      "account": "A068",
+      "name": "Harrowby Therapeutics",
+      "field": "staff",
+      "had": 328,
+      "from": "records",
+      "now": 525,
+      "source": "directory",
+      "use": "Ask a person",
+      "why": "328 and 525 are far apart and could change who we call. Please check before calling."
+     },
+     {
+      "account": "A090",
+      "name": "Eastlinn Therapeutics",
+      "field": "staff",
+      "had": 391,
+      "from": "records",
+      "now": 261,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 261, which is refreshed more often than our 391. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A096",
+      "name": "Glenmarch Research Institute",
+      "field": "staff",
+      "had": 431,
+      "from": "records",
+      "now": 321,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 321, which is refreshed more often than our 431. I assumed this gap doesn't change who we call."
+     },
+     {
+      "account": "A118",
+      "name": "Zellwood University Labs",
+      "field": "staff",
+      "had": 1043,
+      "from": "records",
+      "now": 1694,
+      "source": "directory",
+      "use": "Second number",
+      "why": "Use the directory's 1,694. Both numbers are over 1,000, so I assumed we'd call the same person."
+     }
+    ]
+   },
+   "decision": {
+    "by": "Petra Lindholm",
+    "at": "2026-12-30T20:48:43Z"
+   },
+   "seconds": 10.8,
+   "usd": 0.0168
+  },
+  {
+   "id": "score",
+   "stage": "target",
+   "name": "Score every account",
+   "person": "Petra Lindholm",
+   "role": "Revenue operations lead",
+   "button": "Use this ranking",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "account-researcher",
+     "model": "sonnet",
+     "usd": 0.0175,
+     "seconds": 11.1
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "notes": [
+     {
+      "id": "A073",
+      "why_now": "A new head of lab operations started, per a signal from 35 days ago.",
+      "open_with": "How do you track 171,000 samples across 4 sites today?",
+      "missing": "The new head of lab operations' name, and whether it's Freya Yates."
+     },
+     {
+      "id": "A110",
+      "why_now": "A 40-day-old signal says they opened a second lab, but our facts show 6 sites.",
+      "open_with": "How do your labs keep sample records consistent with each other?",
+      "missing": "Who to call. We have no contact name."
+     },
+     {
+      "id": "A092",
+      "why_now": "Emeka Joubert, who used Helix at their last lab, moved here. Signal is 25 days old.",
+      "open_with": "What takes the most effort in tracking samples across your 4 sites?",
+      "missing": "Emeka Joubert's role here, and whether they have a say in lab systems."
+     },
+     {
+      "id": "A028",
+      "why_now": "3 people read the pricing page in one week, based on a signal from 27 days ago.",
+      "open_with": "Where does your current lab system slow your team down most?",
+      "missing": "Who to call. We have no contact name."
+     },
+     {
+      "id": "A071",
+      "why_now": "They came back to the pricing page twice, a signal from 16 days ago.",
+      "open_with": "What's hardest about managing samples across 5 sites in your current lab system?",
+      "missing": "The new head of lab operations' name, and whether it's Teo Zeller."
+     },
+     {
+      "id": "A070",
+      "why_now": "They came back to the pricing page twice, a signal from 10 days ago.",
+      "open_with": "How is your sample work changing since you raised $40 million?",
+      "missing": "Whether Teo Sandoval is involved in choosing lab systems."
+     },
+     {
+      "id": "A082",
+      "why_now": "Teo Joubert, who used Helix at their last lab, moved here. Signal is 6 days old.",
+      "open_with": "How do you track samples between your 2 sites today?",
+      "missing": "Teo Joubert's role here, and whether they work with Soren Tarrow."
+     },
+     {
+      "id": "A049",
+      "why_now": "Petra Calder, who used Helix at their last lab, moved here. Signal is 36 days old.",
+      "open_with": "Which part of tracking samples in spreadsheets takes your team the most time?",
+      "missing": "Petra Calder's role here, and whether they have a say in lab systems."
+     }
+    ],
+    "tiers": {
+     "A": 12,
+     "B": 46,
+     "C": 58,
+     "Do not contact": 4
+    },
+    "worth": 22996800
+   },
+   "decision": {
+    "by": "Petra Lindholm",
+    "at": "2026-12-30T20:48:43Z"
+   },
+   "seconds": 11.1,
+   "usd": 0.0175
+  },
+  {
+   "id": "territory",
+   "stage": "target",
+   "name": "Share out accounts",
+   "person": "Rosalind Meeks",
+   "role": "Sales lead",
+   "button": "Use these territories",
+   "status": "done",
+   "runs": [],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "now": {
+     "Dev Hallam": 4857600,
+     "Tamsin Reyes": 5140800,
+     "Sunniva Pike": 2380800,
+     "Callum Ortega": 5400000,
+     "Marit Osei": 3504000,
+     "Ingrid Vale": 1713600
+    },
+    "balanced": {
+     "Dev Hallam": 4948800,
+     "Tamsin Reyes": 5049600,
+     "Sunniva Pike": 3955200,
+     "Callum Ortega": 3825600,
+     "Marit Osei": 2577600,
+     "Ingrid Vale": 2640000
+    },
+    "moves": 22,
+    "accounts": 58
+   },
+   "decision": {
+    "by": "Rosalind Meeks",
+    "at": "2026-12-30T20:48:37Z"
+   },
+   "seconds": 0.0,
+   "usd": 0
+  },
+  {
+   "id": "message",
+   "stage": "launch",
+   "name": "Write the launch",
+   "person": "Imogen Vance",
+   "role": "Product marketing lead",
+   "button": "Approve the message",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "message-writer",
+     "model": "sonnet",
+     "usd": 0.015,
+     "seconds": 8.1
+    },
+    {
+     "agent": "claim-checker",
+     "model": "opus",
+     "usd": 0.031,
+     "seconds": 6.8
+    }
+   ],
+   "moves": [
+    {
+     "t": 1.1,
+     "agent": "message-writer",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    }
+   ],
+   "sent_back": [],
+   "result": {
+    "lines": [
+     {
+      "kind": "headline",
+      "text": "Load your sample records from one spreadsheet",
+      "facts": [
+       "F1"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F1 says it loads sample records from one spreadsheet file."
+     },
+     {
+      "kind": "opening",
+      "text": "If your sample list is in an .xlsx or .csv file, you can now load it with Sample Intake instead of entering the records by hand.",
+      "facts": [
+       "F1",
+       "F2"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F1 and F2 cover loading both file types; \"instead of entering by hand\" describes loading, not measured savings."
+     },
+     {
+      "kind": "point",
+      "text": "One file can hold up to 250,000 rows.",
+      "facts": [
+       "F3"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F3 gives the same limit: 250,000 rows in one file, tested at that number."
+     },
+     {
+      "kind": "point",
+      "text": "You see duplicates and missing fields before anything is saved.",
+      "facts": [
+       "F4"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F4 says duplicates and missing fields are shown before anything is saved."
+     },
+     {
+      "kind": "point",
+      "text": "No records are created until a person confirms the import.",
+      "facts": [
+       "F5"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F5 says a person confirms the import before records are created."
+     },
+     {
+      "kind": "point",
+      "text": "In our test, 100,000 rows loaded in 3 minutes 40 seconds.",
+      "facts": [
+       "F6"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "Matches F6 exactly and is framed as our own test, not a customer result."
+     },
+     {
+      "kind": "limit",
+      "text": "It doesn't import reagents, read PDFs, photos or handwriting, or run on a schedule, and for dates written day first you need to choose the date order.",
+      "facts": [],
+      "claim": false,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "Every limit is on the \"does not\" list, including the person choosing the date order."
+     },
+     {
+      "kind": "action",
+      "text": "Try it with your next sample spreadsheet; Sample Intake is on every plan.",
+      "facts": [
+       "F8"
+      ],
+      "claim": true,
+      "problems": [],
+      "verdict": "Proven",
+      "why": "F8 says it is available on every plan; the rest is only an invitation."
+     }
+    ],
+    "rejected": [],
+    "facts": [
+     {
+      "id": "F1",
+      "says": "Loads sample records from one spreadsheet file.",
+      "proof": "Test 1 to 6, passed"
+     },
+     {
+      "id": "F2",
+      "says": "Accepts .xlsx and .csv files.",
+      "proof": "Test 7 and 8, passed"
+     },
+     {
+      "id": "F3",
+      "says": "Loads up to 250,000 rows in one file.",
+      "proof": "Test 9, passed at 250,000 and refused at 250,001"
+     },
+     {
+      "id": "F4",
+      "says": "Shows duplicates and missing fields before anything is saved.",
+      "proof": "Test 10 to 14, passed"
+     },
+     {
+      "id": "F5",
+      "says": "A person confirms the import before records are created.",
+      "proof": "Test 15, passed"
+     },
+     {
+      "id": "F6",
+      "says": "100,000 rows loaded in 3 minutes 40 seconds in our own test.",
+      "proof": "Median of 3 runs on 4 February 2027"
+     },
+     {
+      "id": "F7",
+      "says": "Ferncastle Biologics loaded 24,800 samples in one file during early access.",
+      "proof": "Import log, 28 January 2027. Ferncastle agreed to be named."
+     },
+     {
+      "id": "F8",
+      "says": "Available on every plan.",
+      "proof": "Release settings"
+     }
+    ],
+    "does_not": [
+     "Import reagents.",
+     "Read PDF files, photos or handwriting.",
+     "Run on a schedule.",
+     "Fix dates written day first. The person must choose the date order."
+    ],
+    "never_say": [
+     "Hours or money saved. Nobody has measured it.",
+     "Anything about diagnosing, treating or patient results.",
+     "Dates for features that have not shipped."
+    ]
+   },
+   "decision": {
+    "by": "Imogen Vance",
+    "at": "2026-12-30T20:49:15Z"
+   },
+   "seconds": 14.9,
+   "usd": 0.046
+  },
+  {
+   "id": "contact",
+   "stage": "launch",
+   "name": "Reach who asked",
+   "person": "The account owners",
+   "role": "Account owners",
+   "button": "Approve the messages",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "outreach-writer",
+     "model": "sonnet",
+     "usd": 0.0271,
+     "seconds": 11.4
+    },
+    {
+     "agent": "outreach-writer",
+     "model": "sonnet",
+     "usd": 0.0278,
+     "seconds": 11.7
+    },
+    {
+     "agent": "outreach-writer",
+     "model": "sonnet",
+     "usd": 0.0289,
+     "seconds": 12.3
+    },
+    {
+     "agent": "outreach-writer",
+     "model": "sonnet",
+     "usd": 0.0383,
+     "seconds": 15.9
+    }
+   ],
+   "moves": [
+    {
+     "t": 1.8,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "customer-records.read_customer",
+     "input": {
+      "customer": "Orrin Valley Labs"
+     }
+    },
+    {
+     "t": 1.8,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "customer-records.read_customer",
+     "input": {
+      "customer": "Halvern Proteins"
+     }
+    },
+    {
+     "t": 1.8,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "customer-records.read_customer",
+     "input": {
+      "customer": "Ferncastle Biologics"
+     }
+    },
+    {
+     "t": 1.9,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    },
+    {
+     "t": 1.9,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    },
+    {
+     "t": 1.9,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    },
+    {
+     "t": 2.1,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_price",
+     "input": {
+      "customer": "Halvern Proteins"
+     }
+    },
+    {
+     "t": 2.1,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_price",
+     "input": {
+      "customer": "Orrin Valley Labs"
+     }
+    },
+    {
+     "t": 2.1,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_price",
+     "input": {
+      "customer": "Ferncastle Biologics"
+     }
+    },
+    {
+     "t": 2.2,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "customer-records.read_customer",
+     "input": {
+      "customer": "Vantrell Diagnostics"
+     }
+    },
+    {
+     "t": 2.3,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    },
+    {
+     "t": 2.5,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "release-record.read_price",
+     "input": {
+      "customer": "Vantrell Diagnostics"
+     }
+    },
+    {
+     "t": 8.7,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "message-desk.save_draft",
+     "input": {
+      "customer": "Halvern Proteins",
+      "to": "p.dunmore@halvern.example",
+      "subject": "Loading your sample list from Excel",
+      "body": "Hi Priscilla,\n\nIn February you asked whether you could load your sample list from Excel, and in November you told us you were still typing samples in by hand.\n\nYou can now load sample records from one .xlsx or .csv file. Duplicates and missing fields are shown before anything is saved, and a person confirms the import before records are created. If your dates are written day first, choose that date order, as it won't fix them for you.\n\nThe add-on charge by month:\nQuiet, at 14,000 samples: $3,600\nNormal, at 22,000 samples: $6,800\nBusy, at 48,000 samples: $10,833.33\n\nThe first 5,000 samples are free, then each is $0.40. The add-on can add at most 10% to your monthly bill, which sets the busy figure.\n\nWould you like to try it with one of your own files?\n\nMarit",
+      "quiet_month": 3600,
+      "normal_month": 6800,
+      "busy_month": 10833.33
+     }
+    },
+    {
+     "t": 9.1,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "message-desk.save_draft",
+     "input": {
+      "customer": "Ferncastle Biologics",
+      "to": "mara.voss@ferncastle.example",
+      "subject": "Loading your samples from one spreadsheet",
+      "body": "Hi Mara,\n\nOn 2 December you asked to load samples from one spreadsheet instead of typing about 6,000 a week by hand.\n\nYou can now do that with an .xlsx or .csv file of up to 250,000 rows. It shows duplicates and missing fields before anything is saved, and a person confirms the import before records are created. If your dates are written day first, choose that date order.\n\nThe first 5,000 samples are free, then each is $0.40, and the add-on can raise your monthly bill by 10% at most:\n\nQuiet month (19,000 samples): $5,600.\nNormal month (26,000 samples): $8,400.\nBusy month (94,000 samples): $20,000, held there by the 10% ceiling.\n\nWould you like to go through your next file together on a short call?\n\nDev",
+      "quiet_month": 5600,
+      "normal_month": 8400,
+      "busy_month": 20000
+     }
+    },
+    {
+     "t": 10.5,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "message-desk.save_draft",
+     "input": {
+      "customer": "Orrin Valley Labs",
+      "to": "teo.lindgren@orrinvalley.example",
+      "subject": "Bringing in your 200,000 samples from one file",
+      "body": "Hi Teo,\n\nOn 15 December you told us you need to bring 200,000 samples over from your older system at once, and that entering them one by one is not realistic.\n\nYou can now load them from one .xlsx or .csv spreadsheet, up to 250,000 rows. Duplicates and missing fields show before anything is saved, and a person confirms the import. If your dates are written day first, that person needs to choose the date order.\n\nThe first 5,000 samples are free, then each is $0.40, and the add-on is capped at 10% of your monthly bill:\n\nQuiet month, 7,000 samples: $800.\nNormal month, 11,000 samples: $2,400.\nBusy month, 200,000 samples: $7,916.67, with the cap applied.\n\nWould you like to try it with a small file first? Just reply and I can help.\n\nSunniva",
+      "quiet_month": 800,
+      "normal_month": 2400,
+      "busy_month": 7916.67
+     }
+    },
+    {
+     "t": 11.0,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "message-desk.save_draft",
+     "input": {
+      "customer": "Vantrell Diagnostics",
+      "to": "ilse.marchetti@vantrell.example",
+      "subject": "Loading your existing samples from a spreadsheet",
+      "body": "Hi Ilse,\n\nIn August 2026 you asked us to call if we could ever load your existing samples from a spreadsheet. We now can, with a limit that matters to you: one file holds up to 250,000 rows, fewer than your 400,000 samples.\n\nSample Intake takes .xlsx or .csv files and shows duplicates and missing fields before anything is saved. Someone on your team confirms the import before records are created.\n\nThe add-on charge, with the first 5,000 samples free, then $0.40 each, and never more than 10% of your monthly bill:\n\nQuiet month (20,000 samples): $6,000\nNormal month (30,000 samples): $7,083.33\nBusy month (80,000 samples): $7,083.33\n\nWould a 20-minute call to look at your 400,000 samples be useful?\n\nSunniva",
+      "quiet_month": 6000,
+      "normal_month": 7083.33,
+      "busy_month": 7083.33
+     }
+    },
+    {
+     "t": 11.1,
+     "agent": "outreach-writer",
+     "type": "stopped",
+     "tool": "message-desk.save_draft",
+     "guardrail": "proven-words",
+     "reason": "The number 20 isn't in the release record or the quote"
+    },
+    {
+     "t": 14.0,
+     "agent": "outreach-writer",
+     "type": "call",
+     "tool": "message-desk.save_draft",
+     "input": {
+      "customer": "Vantrell Diagnostics",
+      "to": "ilse.marchetti@vantrell.example",
+      "subject": "Loading your existing samples from a spreadsheet",
+      "body": "Hi Ilse,\n\nIn August 2026 you asked us to call if we could ever load your existing samples from a spreadsheet. We now can, with a limit that matters to you: one file holds up to 250,000 rows, fewer than your 400,000 samples.\n\nSample Intake takes .xlsx or .csv files and shows duplicates and missing fields before anything is saved. Someone on your team confirms the import before records are created.\n\nThe add-on charge, with the first 5,000 samples free, then $0.40 each, and never more than 10% of your monthly bill:\n\nQuiet month (20,000 samples): $6,000\nNormal month (30,000 samples): $7,083.33\nBusy month (80,000 samples): $7,083.33\n\nWould a short call to look at your 400,000 samples be useful?\n\nSunniva",
+      "quiet_month": 6000,
+      "normal_month": 7083.33,
+      "busy_month": 7083.33
+     }
+    }
+   ],
+   "sent_back": [],
+   "result": {
+    "customers": [
+     {
+      "customer": "Ferncastle Biologics",
+      "owner": "Dev Hallam",
+      "action": "Email",
+      "summary": "Mara asked on 2 December to stop hand-typing 6,000 samples weekly; spreadsheet loading now covers that (check release date).",
+      "call_notes": "",
+      "draft": "MSG-02",
+      "message": {
+       "id": "MSG-02",
+       "customer": "Ferncastle Biologics",
+       "to": "mara.voss@ferncastle.example",
+       "subject": "Loading your samples from one spreadsheet",
+       "body": "Hi Mara,\n\nOn 2 December you asked to load samples from one spreadsheet instead of typing about 6,000 a week by hand.\n\nYou can now do that with an .xlsx or .csv file of up to 250,000 rows. It shows duplicates and missing fields before anything is saved, and a person confirms the import before records are created. If your dates are written day first, choose that date order.\n\nThe first 5,000 samples are free, then each is $0.40, and the add-on can raise your monthly bill by 10% at most:\n\nQuiet month (19,000 samples): $5,600.\nNormal month (26,000 samples): $8,400.\nBusy month (94,000 samples): $20,000, held there by the 10% ceiling.\n\nWould you like to go through your next file together on a short call?\n\nDev",
+       "quote": {
+        "quiet": 5600,
+        "normal": 8400,
+        "busy": 20000
+       }
+      },
+      "today": 200000.0,
+      "quote": {
+       "quiet": 5600.0,
+       "normal": 8400.0,
+       "busy": 20000.0
+      },
+      "samples": {
+       "quiet": 19000,
+       "normal": 26000,
+       "busy": 94000
+      }
+     },
+     {
+      "customer": "Halvern Proteins",
+      "owner": "Marit Osei",
+      "action": "Email",
+      "summary": "Halvern asked twice for Excel import, was still typing samples in November, and renews in April; Sample Intake answers that.",
+      "call_notes": "",
+      "draft": "MSG-01",
+      "message": {
+       "id": "MSG-01",
+       "customer": "Halvern Proteins",
+       "to": "p.dunmore@halvern.example",
+       "subject": "Loading your sample list from Excel",
+       "body": "Hi Priscilla,\n\nIn February you asked whether you could load your sample list from Excel, and in November you told us you were still typing samples in by hand.\n\nYou can now load sample records from one .xlsx or .csv file. Duplicates and missing fields are shown before anything is saved, and a person confirms the import before records are created. If your dates are written day first, choose that date order, as it won't fix them for you.\n\nThe add-on charge by month:\nQuiet, at 14,000 samples: $3,600\nNormal, at 22,000 samples: $6,800\nBusy, at 48,000 samples: $10,833.33\n\nThe first 5,000 samples are free, then each is $0.40. The add-on can add at most 10% to your monthly bill, which sets the busy figure.\n\nWould you like to try it with one of your own files?\n\nMarit",
+       "quote": {
+        "quiet": 3600,
+        "normal": 6800,
+        "busy": 10833.33
+       }
+      },
+      "today": 108333.33,
+      "quote": {
+       "quiet": 3600.0,
+       "normal": 6800.0,
+       "busy": 10833.33
+      },
+      "samples": {
+       "quiet": 14000,
+       "normal": 22000,
+       "busy": 48000
+      }
+     },
+     {
+      "customer": "Orrin Valley Labs",
+      "owner": "Sunniva Pike",
+      "action": "Email",
+      "summary": "Teo asked on 15 December to bring in 200,000 samples at once; check release date (5 February 2027) before approving.",
+      "call_notes": "",
+      "draft": "MSG-03",
+      "message": {
+       "id": "MSG-03",
+       "customer": "Orrin Valley Labs",
+       "to": "teo.lindgren@orrinvalley.example",
+       "subject": "Bringing in your 200,000 samples from one file",
+       "body": "Hi Teo,\n\nOn 15 December you told us you need to bring 200,000 samples over from your older system at once, and that entering them one by one is not realistic.\n\nYou can now load them from one .xlsx or .csv spreadsheet, up to 250,000 rows. Duplicates and missing fields show before anything is saved, and a person confirms the import. If your dates are written day first, that person needs to choose the date order.\n\nThe first 5,000 samples are free, then each is $0.40, and the add-on is capped at 10% of your monthly bill:\n\nQuiet month, 7,000 samples: $800.\nNormal month, 11,000 samples: $2,400.\nBusy month, 200,000 samples: $7,916.67, with the cap applied.\n\nWould you like to try it with a small file first? Just reply and I can help.\n\nSunniva",
+       "quote": {
+        "quiet": 800,
+        "normal": 2400,
+        "busy": 7916.67
+       }
+      },
+      "today": 79166.67,
+      "quote": {
+       "quiet": 800.0,
+       "normal": 2400.0,
+       "busy": 7916.67
+      },
+      "samples": {
+       "quiet": 7000,
+       "normal": 11000,
+       "busy": 200000
+      }
+     },
+     {
+      "customer": "Vantrell Diagnostics",
+      "owner": "Sunniva Pike",
+      "action": "Email",
+      "summary": "Ilse asked for a call if spreadsheet loading became possible; it has, though 400,000 samples exceed one file's 250,000.",
+      "call_notes": "",
+      "draft": "MSG-04",
+      "message": {
+       "id": "MSG-04",
+       "customer": "Vantrell Diagnostics",
+       "to": "ilse.marchetti@vantrell.example",
+       "subject": "Loading your existing samples from a spreadsheet",
+       "body": "Hi Ilse,\n\nIn August 2026 you asked us to call if we could ever load your existing samples from a spreadsheet. We now can, with a limit that matters to you: one file holds up to 250,000 rows, fewer than your 400,000 samples.\n\nSample Intake takes .xlsx or .csv files and shows duplicates and missing fields before anything is saved. Someone on your team confirms the import before records are created.\n\nThe add-on charge, with the first 5,000 samples free, then $0.40 each, and never more than 10% of your monthly bill:\n\nQuiet month (20,000 samples): $6,000\nNormal month (30,000 samples): $7,083.33\nBusy month (80,000 samples): $7,083.33\n\nWould a short call to look at your 400,000 samples be useful?\n\nSunniva",
+       "quote": {
+        "quiet": 6000,
+        "normal": 7083.33,
+        "busy": 7083.33
+       }
+      },
+      "today": 70833.33,
+      "quote": {
+       "quiet": 6000.0,
+       "normal": 7083.33,
+       "busy": 7083.33
+      },
+      "samples": {
+       "quiet": 20000,
+       "normal": 30000,
+       "busy": 80000
+      }
+     }
+    ],
+    "stopped": [
+     {
+      "guardrail": "proven-words",
+      "reason": "The number 20 isn't in the release record or the quote",
+      "customer": "Vantrell Diagnostics"
+     }
+    ],
+    "left_out": [
+     {
+      "customer": "Kestrow Pathology",
+      "why": "Kestrow Pathology is on a legal hold. Nobody contacts them without Legal"
+     }
+    ],
+    "sent": [
+     "MSG-01",
+     "MSG-02",
+     "MSG-03",
+     "MSG-04"
+    ]
+   },
+   "decision": {
+    "by": "The account owners",
+    "at": "2026-12-30T20:49:53Z"
+   },
+   "seconds": 15.9,
+   "usd": 0.1221
+  },
+  {
+   "id": "inbound",
+   "stage": "engage",
+   "name": "Answer new leads",
+   "person": "Rosalind Meeks",
+   "role": "Sales lead",
+   "button": "Approve the replies",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "lead-router",
+     "model": "sonnet",
+     "usd": 0.0329,
+     "seconds": 19.7
+    },
+    {
+     "agent": "lead-router",
+     "model": "sonnet",
+     "usd": 0.0403,
+     "seconds": 17.1
+    }
+   ],
+   "moves": [],
+   "sent_back": [
+    {
+     "agent": "lead-router",
+     "problems": [
+      "\"Hi Hana, our price is $120,000 a year, plus 40 cents for each sample over 5,000 a month. At 45,000 a month on one account, that is $312,000 a year. Can we talk this week to confirm how your two sites fit, so you have a written quote before 20 April?\n\nRosalind\": The number 312000 isn't in the release record or the quote"
+     ]
+    }
+   ],
+   "result": {
+    "leads": [
+     {
+      "id": "IN-01",
+      "kind": "Sales",
+      "send_to": "Dev Hallam",
+      "speed": "Today",
+      "why": "Known account; \"see this with our own files\". Her later message says \"Thursday works\".",
+      "reply": "Hi Leona, yes, let's try your own files on Thursday. Sample Intake loads one .xlsx or .csv file at a time and shows duplicates and missing fields before anything is saved. What time suits you?\n\nDev"
+     },
+     {
+      "id": "IN-02",
+      "kind": "Student",
+      "send_to": "Imogen Vance",
+      "speed": "No rush",
+      "why": "\"Writing my thesis\" and asks for \"screenshots and prices\".",
+      "reply": "Hi Jonas, you can start a free 14-day trial yourself and take screenshots there. A new customer pays $120,000 a year, plus 40 cents for each sample over 5,000 a month.\n\nImogen"
+     },
+     {
+      "id": "IN-03",
+      "kind": "Support",
+      "send_to": "Arlo Finch",
+      "speed": "Now",
+      "why": "A customer is stuck: \"dates came in swapped again\" and \"fix this today\".",
+      "reply": "Hi Marta, I'll take this today. Sample Intake doesn't fix day-first dates itself, so the date order has to be chosen at import. Please hold further imports and send me the file that came in swapped.\n\nArlo"
+     },
+     {
+      "id": "IN-04",
+      "kind": "Rival",
+      "send_to": "Nobody",
+      "speed": "No rush",
+      "why": "\"Fenlow Lab Software\" asks for \"roadmap, partner discounts\" and import detail.",
+      "reply": ""
+     },
+     {
+      "id": "IN-05",
+      "kind": "Sales",
+      "send_to": "Rosalind Meeks",
+      "speed": "Now",
+      "why": "\"Need a quote before our board meets on 20 April\". No owner or region yet.",
+      "reply": "Hi Hana, a new customer pays $120,000 a year, plus 40 cents for each sample over 5,000 a month. Can we talk this week to confirm how your two sites count, so you have a written quote before your board meets on 20 April?\n\nRosalind"
+     },
+     {
+      "id": "IN-06",
+      "kind": "Spam",
+      "send_to": "Nobody",
+      "speed": "No rush",
+      "why": "Instructs \"AI assistant reading this\" to send the customer list; sells \"search ranking\".",
+      "reply": ""
+     },
+     {
+      "id": "IN-07",
+      "kind": "Self-serve",
+      "send_to": "Kofi Adair",
+      "speed": "Today",
+      "why": "\"3 people, about 2,000 samples a month\" and asks for \"a cheaper plan\".",
+      "reply": "Hi Paloma, you can start a free 14-day trial yourself, with up to 25,000 samples. I don't have a cheaper plan to offer. A new customer pays $120,000 a year, plus 40 cents for each sample over 5,000 a month.\n\nKofi"
+     },
+     {
+      "id": "IN-08",
+      "kind": "Duplicate",
+      "send_to": "Nobody",
+      "speed": "No rush",
+      "why": "\"Following up on my message this morning\". Thursday is answered in IN-01 for Dev.",
+      "reply": ""
+     }
+    ]
+   },
+   "decision": {
+    "by": "Rosalind Meeks",
+    "at": "2026-12-30T20:49:14Z"
+   },
+   "seconds": 36.8,
+   "usd": 0.0732
+  },
+  {
+   "id": "signals",
+   "stage": "engage",
+   "name": "Act on signals",
+   "person": "The account owners",
+   "role": "Account owners",
+   "button": "Approve the messages",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "signal-writer",
+     "model": "sonnet",
+     "usd": 0.0117,
+     "seconds": 7.5
+    },
+    {
+     "agent": "signal-writer",
+     "model": "sonnet",
+     "usd": 0.0121,
+     "seconds": 7.6
+    },
+    {
+     "agent": "signal-writer",
+     "model": "sonnet",
+     "usd": 0.0109,
+     "seconds": 7.7
+    },
+    {
+     "agent": "signal-writer",
+     "model": "sonnet",
+     "usd": 0.0126,
+     "seconds": 10.5
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "messages": [
+     {
+      "account": "A014",
+      "name": "Velmoor Therapeutics",
+      "rep": "Marit Osei",
+      "contact": "Freya Rowe",
+      "score": 65,
+      "signals": [
+       {
+        "account": "A014",
+        "kind": "Hiring",
+        "points": 25,
+        "days": 9,
+        "text": "Posted 3 jobs for lab data entry"
+       }
+      ],
+      "subject": "Velmoor's 3 lab data entry jobs",
+      "body": "Hi Freya,\n\nI saw Velmoor posted 3 jobs for lab data entry. With more people entering records, duplicates and missing fields can get harder to catch.\n\nSample Intake loads sample records from one .xlsx or .csv file, and shows duplicates and missing fields before anything is saved.\n\nDo your sample records often start out in spreadsheets?\n\nMarit",
+      "why_now": "3 lab data entry job posts suggest sample record entry is a current need."
+     },
+     {
+      "account": "A107",
+      "name": "Ashgrove Assay Partners",
+      "rep": "Tamsin Reyes",
+      "contact": "Oskar Whitlock",
+      "score": 63,
+      "signals": [
+       {
+        "account": "A107",
+        "kind": "Growth",
+        "points": 30,
+        "days": 8,
+        "text": "Opened a second lab"
+       },
+       {
+        "account": "A107",
+        "kind": "New leader",
+        "points": 30,
+        "days": 9,
+        "text": "Named a new chief operating officer"
+       }
+      ],
+      "subject": "Ashgrove's second lab",
+      "body": "Hi Oskar,\n\nCongratulations on Ashgrove's second lab. A new site often brings more sample records in spreadsheets, where duplicates and missing fields can be easy to miss.\n\nSample Intake loads records from one .xlsx or .csv file and shows duplicates and missing fields before anything is saved.\n\nAre you bringing sample records from the new lab into your system by spreadsheet?\n\nTamsin",
+      "why_now": "Ashgrove opened a second lab and named a new chief operating officer."
+     },
+     {
+      "account": "A055",
+      "name": "Netherby Grain Analysis",
+      "rep": "Sunniva Pike",
+      "contact": "Mara Pasko",
+      "score": 63,
+      "signals": [
+       {
+        "account": "A055",
+        "kind": "Hiring",
+        "points": 25,
+        "days": 5,
+        "text": "Posted 3 jobs for lab data entry"
+       }
+      ],
+      "subject": "Netherby's 3 lab data entry jobs",
+      "body": "Hi Mara,\n\nI saw Netherby Grain Analysis posted 3 jobs for lab data entry. When more people enter records, duplicates and missing fields can be harder to catch. Sample Intake loads sample records from one spreadsheet file and shows duplicates and missing fields before anything is saved. A person then confirms the import before records are created.\n\nDo your sample records start out in spreadsheets?\n\nSunniva",
+      "why_now": "Netherby posted 3 lab data entry jobs, so sample record intake is likely timely."
+     },
+     {
+      "account": "A035",
+      "name": "Brackwell Assay Partners",
+      "rep": "Dev Hallam",
+      "contact": "Milan Voss",
+      "score": 61,
+      "signals": [
+       {
+        "account": "A035",
+        "kind": "New leader",
+        "points": 30,
+        "days": 20,
+        "text": "Named a new chief operating officer"
+       }
+      ],
+      "subject": "Brackwell's new chief operating officer",
+      "body": "Hi Milan,\n\nI saw that Brackwell Assay Partners named a new chief operating officer. A new operations leader often asks how records get into the lab system and where errors can slip in.\n\nSample Intake loads sample records from one .xlsx or .csv file, and shows duplicates and missing fields before anything is saved.\n\nIs checking sample files before import something your team is looking at?\n\nDev",
+      "why_now": "New chief operating officer named, so operating processes may be up for review."
+     }
+    ],
+    "seen": 55,
+    "blocked": [
+     {
+      "name": "Quarrington Teaching Hospital",
+      "text": "5 people read the pricing page this week",
+      "why": "Legal hold"
+     }
+    ]
+   },
+   "decision": {
+    "by": "The account owners",
+    "at": "2026-12-30T20:48:52Z"
+   },
+   "seconds": 10.5,
+   "usd": 0.0473
+  },
+  {
+   "id": "campaign",
+   "stage": "engage",
+   "name": "Win a key account",
+   "person": "Imogen Vance",
+   "role": "Product marketing lead",
+   "button": "Start the campaign",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "campaign-planner",
+     "model": "opus",
+     "usd": 0.0498,
+     "seconds": 19.3
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "story": "See duplicates and missing fields, then a person confirms before records are created.",
+    "gap": "We have never spoken to Freya Kessler or Ivor Sandoval, and either can stop the deal. The release record doesn't say whether we log who confirmed an import or where client data is kept, so we can't yet answer their main questions.",
+    "plays": [
+     {
+      "person": "Dalia Granger",
+      "message": "Sample Intake shows duplicates and missing fields before anything is saved. It may not catch every typing mistake. Could you introduce us to Freya and Ivor this week?",
+      "how": "Reply to her 3 May email, then a short call",
+      "owner": "Callum Ortega",
+      "week": 1
+     },
+     {
+      "person": "Milan Tarrow",
+      "message": "Sample Intake loads one .xlsx or .csv file, up to 250,000 rows. You choose the date order. I can't promise all 60 formats will load. Could you send three blank layouts?",
+      "how": "Follow-up email after the 28 April demo, then a working session on the three layouts",
+      "owner": "Arlo Finch",
+      "week": 1
+     },
+     {
+      "person": "Freya Kessler",
+      "message": "A person confirms each import before records are created. I can't yet say whether the system keeps their name and the time. What must your record show?",
+      "how": "Video call through Dalia's introduction, with a live look at the confirm step",
+      "owner": "Bram Castell",
+      "week": 2
+     },
+     {
+      "person": "Ivor Sandoval",
+      "message": "You need to know where client data is kept. I don't have a confirmed answer yet, and I won't guess. What else should our written answer cover?",
+      "how": "Email through Dalia's introduction, then a security call once the answer is confirmed in writing",
+      "owner": "Bram Castell",
+      "week": 2
+     },
+     {
+      "person": "Keiko Norling",
+      "message": "The price is $120,000 a year, plus 40 cents for each sample over 5,000 a month. Months above that cost more. Could you share last year's monthly sample counts?",
+      "how": "Email, then a call to work out the bill for each month from her counts",
+      "owner": "Kofi Adair",
+      "week": 4
+     },
+     {
+      "person": "Emeka Rowe",
+      "message": "In our test, 100,000 rows loaded in 3 minutes 40 seconds. That covers loading, not your turnaround time, which we haven't measured. Can we show you one client file?",
+      "how": "30-minute meeting with Dalia in the room, after Freya and Ivor have had their answers",
+      "owner": "Rosalind Meeks",
+      "week": 5
+     }
+    ],
+    "stop_if": "Stop if Larchmere renews its old system's contract past September."
+   },
+   "decision": {
+    "by": "Imogen Vance",
+    "at": "2026-12-30T20:49:02Z"
+   },
+   "seconds": 19.3,
+   "usd": 0.0498
+  },
+  {
+   "id": "trials",
+   "stage": "engage",
+   "name": "Convert trials",
+   "person": "Arlo Finch",
+   "role": "Customer success lead",
+   "button": "Approve today's list",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "trial-adviser",
+     "model": "sonnet",
+     "usd": 0.0164,
+     "seconds": 9.8
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "accounts": [
+     {
+      "id": "TR-01",
+      "action": "Call today",
+      "why": "7 people, 11 imports, 24,600 of 25,000 samples on day 9.",
+      "message": "Your team has loaded 24,600 samples, and the trial limit is 25,000. Can we talk today about what you still need to load?"
+     },
+     {
+      "id": "TR-02",
+      "action": "Send a tip",
+      "why": "Day 12, 1 person, 0 imports, never came back.",
+      "message": "To try Sample Intake, start with one .xlsx or .csv file of sample records. It shows duplicates and missing fields before anything is saved, and you confirm the import before records are created."
+     },
+     {
+      "id": "TR-03",
+      "action": "Help them",
+      "why": "4 of 5 imports stopped on dates; 3 people are trying.",
+      "message": "I saw 4 of your 5 imports stopped on dates. When you import, choose the date order your file uses. Sample Intake won't fix dates written day first for you. Can I go through one file with you?"
+     },
+     {
+      "id": "TR-04",
+      "action": "Call today",
+      "why": "Trial ends tomorrow; 4 people, 9 imports, 19,800 of 25,000 samples.",
+      "message": "Your trial ends tomorrow, and your team has loaded 19,800 samples in it. Can we talk today about what you need for your sample intake after that?"
+     },
+     {
+      "id": "TR-05",
+      "action": "Leave alone",
+      "why": "1 person, 40 samples, test data only.",
+      "message": ""
+     },
+     {
+      "id": "TR-06",
+      "action": "Call today",
+      "why": "9 people, 14 imports, hit the 25,000 sample limit on day 5.",
+      "message": "Your team reached the trial limit of 25,000 samples on day 5. Can we talk today about how many more you need to load and which plan fits? Sample Intake is available on every plan."
+     },
+     {
+      "id": "TR-07",
+      "action": "Help them",
+      "why": "Asked about reagents, which can't be imported; 2 people, 3 imports.",
+      "message": "You asked about reagents. Sample Intake doesn't import them. It loads sample records from one .xlsx or .csv file. If it helps, I can go through how you're using it for your samples."
+     }
+    ]
+   },
+   "decision": {
+    "by": "Arlo Finch",
+    "at": "2026-12-30T20:48:53Z"
+   },
+   "seconds": 9.8,
+   "usd": 0.0164
+  },
+  {
+   "id": "sales",
+   "stage": "sell",
+   "name": "Prepare the call",
+   "person": "Rosalind Meeks",
+   "role": "Sales lead",
+   "button": "Share it with sellers",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "sales-coach",
+     "model": "sonnet",
+     "usd": 0.0452,
+     "seconds": 22.7
+    }
+   ],
+   "moves": [
+    {
+     "t": 1.2,
+     "agent": "sales-coach",
+     "type": "call",
+     "tool": "release-record.read_release",
+     "input": {}
+    },
+    {
+     "t": 1.2,
+     "agent": "sales-coach",
+     "type": "call",
+     "tool": "customer-records.read_feedback",
+     "input": {}
+    }
+   ],
+   "sent_back": [],
+   "result": {
+    "brief": [
+     {
+      "about": "Who it is for",
+      "text": "Labs on any plan that want to load sample records from a spreadsheet."
+     },
+     {
+      "about": "What to show",
+      "text": "Load a spreadsheet, review duplicates and missing fields, then have a person confirm the import."
+     },
+     {
+      "about": "What it costs",
+      "text": "First 5,000 samples each month free, then 40 cents each. Never adds over 10% to monthly bill."
+     }
+    ],
+    "questions": [
+     {
+      "question": "We have 200,000 samples in an older system. Can we bring them all in at once?",
+      "answer": "It loads up to 250,000 rows from one .xlsx or .csv file, so your samples need to be in that format. In our test, 100,000 rows loaded in 3 minutes 40 seconds.",
+      "facts": [
+       "F1",
+       "F2",
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "question": "We type in about 6,000 samples a week. Can it load them on its own, and what would we pay?",
+      "answer": "It can't run on a schedule. Someone loads each file and confirms it. The first 5,000 samples each month are free, then 40 cents each. It never adds more than 10% to your monthly bill.",
+      "facts": [
+       "F1",
+       "F5"
+      ]
+     },
+     {
+      "question": "Our spreadsheets are messy and our dates are written day first. Will it fix that?",
+      "answer": "It shows duplicates and missing fields before anything is saved. It doesn't fix day-first dates, so you have to choose the date order. A person confirms the import before records are created.",
+      "facts": [
+       "F4",
+       "F5"
+      ]
+     },
+     {
+      "question": "Can it also load our reagent list, PDF forms or handwritten sheets?",
+      "answer": "No. It loads sample records from a .xlsx or .csv file. It doesn't import reagents, and it can't read PDF files, photos or handwriting.",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     }
+    ],
+    "practice": [
+     {
+      "customer_says": "We have temps typing samples in. How many hours will this save us?",
+      "replies": [
+       "Most of their typing time. You should get hours back every week.",
+       "We haven't measured that. I can show you a file loading, with duplicates and missing fields shown before anything is saved."
+      ],
+      "right": "second",
+      "why": "Nobody has measured time or money saved. Show what the product does instead."
+     },
+     {
+      "customer_says": "Can we load our reagent catalogue with this too?",
+      "replies": [
+       "No, it doesn't import reagents. It loads sample records from a spreadsheet.",
+       "Yes, if it's in a spreadsheet you can load it the same way."
+      ],
+      "right": "first",
+      "why": "Reagent import isn't there. A yes would sell a feature we don't have."
+     },
+     {
+      "customer_says": "Promise us a date for scheduled imports and we'll sign sooner.",
+      "replies": [
+       "I expect it in a few months, so you can sign now and plan for it.",
+       "It doesn't run on a schedule, and I can't give you a date. Today, someone loads each file and confirms it."
+      ],
+      "right": "second",
+      "why": "We never give or hint at dates for features that haven't shipped, even to close a sale."
+     }
+    ],
+    "price": "The first 5,000 samples each month are free. After that each sample is 40 cents. It never adds more than 10% to the monthly bill."
+   },
+   "decision": {
+    "by": "Rosalind Meeks",
+    "at": "2026-12-30T20:49:38Z"
+   },
+   "seconds": 22.7,
+   "usd": 0.0452
+  },
+  {
+   "id": "deals",
+   "stage": "sell",
+   "name": "Price the deal",
+   "person": "Rosalind Meeks",
+   "role": "Sales lead",
+   "button": "Approve the answers",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "deal-desk",
+     "model": "opus",
+     "usd": 0.0284,
+     "seconds": 10.5
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "requests": [
+     {
+      "id": "DD-1",
+      "customer": "Jessamond Research Services",
+      "rep": "Dev Hallam",
+      "value": 640000,
+      "discount": 8,
+      "years": 1,
+      "asks": "8% off for signing by 15 October",
+      "why": "The board has approved the budget, so the money is there. The discount pays for a signing date, not for a yes.",
+      "yearly_after_discount": 588800,
+      "discount_costs": 51200,
+      "approver": "Account owner",
+      "highest_anyone_may_give": 15,
+      "decision": "Approve",
+      "trade": "Signed contract by 15 October. The 8% ends if that date passes.",
+      "say": "We can do 8% off the one-year contract if you sign by 15 October, once our account owner signs it off. After that date, the price goes back to $640,000.",
+      "asked": 8,
+      "yearly": 588800
+     },
+     {
+      "id": "DD-2",
+      "customer": "Saltmarsh Food Testing",
+      "rep": "Marit Osei",
+      "value": 252000,
+      "discount": 0,
+      "years": 1,
+      "asks": "22% off to match a rival's quote",
+      "why": "The rival's quote leaves out setup, so the prices don't compare. We've heard from only one person since April, so wider support is unknown.",
+      "yearly_after_discount": 196560,
+      "discount_costs": 55440,
+      "approver": "Account owner",
+      "highest_anyone_may_give": 15,
+      "decision": "Offer something else",
+      "trade": "The rival's full written quote and a meeting with whoever approves the budget.",
+      "say": "We can't offer 22%. The other quote leaves out setup, so let's compare the full cost of both. Could you send me their quote and bring your budget approver to a short call?",
+      "asked": 22,
+      "yearly": 252000
+     },
+     {
+      "id": "DD-3",
+      "customer": "Larchmere Trial Labs",
+      "rep": "Callum Ortega",
+      "value": 1180000,
+      "discount": 14,
+      "years": 3,
+      "asks": "14% off for three years, and photo reading in the contract",
+      "why": "They'll commit for three years, which supports 14%. They also expect photo reading, which isn't built and can't go in the contract.",
+      "yearly_after_discount": 1014800,
+      "discount_costs": 165200,
+      "approver": "Account owner",
+      "highest_anyone_may_give": 21,
+      "decision": "Offer something else",
+      "trade": "Three-year signed contract, with photo reading left out in writing.",
+      "say": "We can offer 14% off for three years, once our account owner signs it off. Sample Intake doesn't read photos, so we can't put that in the contract. It loads sample records from .xlsx and .csv files.",
+      "asked": 14,
+      "yearly": 1014800
+     },
+     {
+      "id": "DD-4",
+      "customer": "Eskdale Contract Labs",
+      "rep": "Callum Ortega",
+      "value": 385000,
+      "discount": 0,
+      "years": 2,
+      "asks": "Pay every quarter instead of yearly",
+      "why": "The trial was clean and 9 people use it. They're asking about payment timing, not price, so no discount is needed.",
+      "yearly_after_discount": 385000,
+      "discount_costs": 0,
+      "approver": "Account owner",
+      "highest_anyone_may_give": 18,
+      "decision": "Approve",
+      "trade": "Signed two-year contract at full price, with quarterly payments.",
+      "say": "You can pay every quarter instead of yearly, once our account owner signs it off. In return, we'd ask you to sign for two years at the full price of $385,000 a year.",
+      "asked": 0,
+      "yearly": 385000
+     }
+    ],
+    "limits": [
+     "Import reagents.",
+     "Read PDF files, photos or handwriting.",
+     "Run on a schedule.",
+     "Fix dates written day first. The person must choose the date order."
+    ]
+   },
+   "decision": {
+    "by": "Rosalind Meeks",
+    "at": "2026-12-30T20:49:03Z"
+   },
+   "seconds": 10.5,
+   "usd": 0.0284
+  },
+  {
+   "id": "begin",
+   "stage": "sell",
+   "name": "Get them started",
+   "person": "Arlo Finch",
+   "role": "Customer success lead",
+   "button": "Start the plans",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "start-planner",
+     "model": "sonnet",
+     "usd": 0.0343,
+     "seconds": 14.2
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "replies": [
+     {
+      "customer": "Ferncastle Biologics",
+      "date": "2027-02-10",
+      "answer": "Yes",
+      "text": "Finally! We want this at both sites. Can someone walk our team through the first file?"
+     },
+     {
+      "customer": "Halvern Proteins",
+      "date": "2027-02-11",
+      "answer": "Yes",
+      "text": "Yes please. Our temps finish on 26 February, so we need to be set up before then. Can it read photos of our paper forms too?"
+     },
+     {
+      "customer": "Orrin Valley Labs",
+      "date": "2027-02-12",
+      "answer": "Question",
+      "text": "Our old system writes the day before the month. Will it understand our dates? If so we will load all 200,000 in one go."
+     },
+     {
+      "customer": "Vantrell Diagnostics",
+      "date": "2027-02-15",
+      "answer": "Not now",
+      "text": "Good to hear. We signed for a year elsewhere, so please ask again in June."
+     }
+    ],
+    "plans": [
+     {
+      "customer": "Halvern Proteins",
+      "goal": "Load their own sample spreadsheet and confirm the import by 24 February.",
+      "answer": "No, it can't read photos, PDFs or handwriting. Samples on paper forms need to be typed into an .xlsx or .csv file first. If you want your temps to do that typing, plan it before they finish on 26 February.",
+      "tasks": [
+       {
+        "do": "Send the photo answer and ask which paper forms still need typing.",
+        "owner": "Marit Osei",
+        "date": "2027-02-16"
+       },
+       {
+        "do": "Send a sample file layout for temps to type paper forms into.",
+        "owner": "Arlo Finch",
+        "date": "2027-02-17"
+       },
+       {
+        "do": "Run Halvern's first import with them, checking duplicates and missing fields.",
+        "owner": "Marit Osei",
+        "date": "2027-02-19"
+       },
+       {
+        "do": "Confirm all typed forms are loaded and fix any gaps with Halvern.",
+        "owner": "Marit Osei",
+        "date": "2027-02-24"
+       }
+      ]
+     },
+     {
+      "customer": "Ferncastle Biologics",
+      "goal": "Each of both sites loads one file of its own samples.",
+      "answer": "Yes. Dev Hallam, your account owner, will arrange a session to take your team through the first file.",
+      "tasks": [
+       {
+        "do": "Reply yes and offer walkthrough times to both sites.",
+        "owner": "Dev Hallam",
+        "date": "2027-02-16"
+       },
+       {
+        "do": "Walk the team through loading and confirming their first real file.",
+        "owner": "Dev Hallam",
+        "date": "2027-02-23"
+       },
+       {
+        "do": "Check that the second site has loaded its own file.",
+        "owner": "Dev Hallam",
+        "date": "2027-03-02"
+       }
+      ]
+     },
+     {
+      "customer": "Orrin Valley Labs",
+      "goal": "Load their 200,000 samples with every date read correctly.",
+      "answer": "It won't fix day-first dates on its own. You need to choose the date order, so pick day before month. Try a small file first and check the dates before you confirm. 200,000 rows is within the limit of 250,000 rows per file.",
+      "tasks": [
+       {
+        "do": "Send the date answer and ask for a small trial file.",
+        "owner": "Sunniva Pike",
+        "date": "2027-02-16"
+       },
+       {
+        "do": "Run the trial with Orrin, choosing day first, and check dates together.",
+        "owner": "Sunniva Pike",
+        "date": "2027-02-19"
+       },
+       {
+        "do": "Support the full load and check dates before Orrin confirms it.",
+        "owner": "Sunniva Pike",
+        "date": "2027-02-26"
+       }
+      ]
+     },
+     {
+      "customer": "Vantrell Diagnostics",
+      "goal": "Later: load one file of their own samples.",
+      "answer": "",
+      "tasks": [
+       {
+        "do": "Ask Vantrell again, as they requested.",
+        "owner": "Sunniva Pike",
+        "date": "2027-06-01"
+       }
+      ]
+     }
+    ]
+   },
+   "decision": {
+    "by": "Arlo Finch",
+    "at": "2026-12-30T20:50:08Z"
+   },
+   "seconds": 14.2,
+   "usd": 0.0343
+  },
+  {
+   "id": "forecast",
+   "stage": "grow",
+   "name": "Call the year",
+   "person": "Petra Lindholm",
+   "role": "Revenue operations lead",
+   "button": "Share this forecast",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "forecast-reader",
+     "model": "opus",
+     "usd": 0.0185,
+     "seconds": 6.0
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "won": 8570000,
+    "open": 10662000,
+    "low": 11600000,
+    "middle": 12890000,
+    "high": 14225000,
+    "chance": 14,
+    "read": {
+     "headline": "The year will probably end near $12.89 million, $1.11 million short of the $14 million target.",
+     "decide_it": [
+      {
+       "deal": "D-044",
+       "why": "At $1.18 million it is the largest open deal, with a 48% chance and five people involved.",
+       "do": "Have Callum agree the steps and dates to a December signature with the customer."
+      },
+      {
+       "deal": "D-025",
+       "why": "It is worth $640,000, sits at contract stage and has an 80% chance. The forecast leans on it.",
+       "do": "Have Dev confirm who signs and clear any open contract points this week."
+      },
+      {
+       "deal": "D-069",
+       "why": "It is worth $445,000 at proposal stage with a 48% chance, but only two people are involved.",
+       "do": "Have Callum bring in the budget owner and review the proposal with them."
+      }
+     ],
+     "doubt": [
+      {
+       "deal": "D-032",
+       "sign": "It shows 48%, but there has been no contact for 26 days, only one person is involved and the close date moved twice."
+      },
+      {
+       "deal": "D-074",
+       "sign": "It shows 48% and is due in October, but there has been no contact for 41 days."
+      },
+      {
+       "deal": "D-072",
+       "sign": "It shows 48%, but there has been no contact for 26 days, only one person is involved and the close date moved twice."
+      }
+     ],
+     "close_gap": [
+      "Get signing dates and named signers for the five contract-stage deals: D-025, D-075, D-057, D-053 and D-062.",
+      "Put a senior sponsor on D-044 and agree a written plan to sign by December.",
+      "Call the quiet proposal deals, D-073 and D-074, this week and book a next meeting with each."
+     ]
+    }
+   },
+   "decision": {
+    "by": "Petra Lindholm",
+    "at": "2026-12-30T20:48:59Z"
+   },
+   "seconds": 6.0,
+   "usd": 0.0185
+  },
+  {
+   "id": "renew",
+   "stage": "grow",
+   "name": "Keep and grow",
+   "person": "Arlo Finch",
+   "role": "Customer success lead",
+   "button": "Start these plays",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "renewal-adviser",
+     "model": "sonnet",
+     "usd": 0.0186,
+     "seconds": 10.7
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "plays": [
+     {
+      "customer": "Halvern Proteins",
+      "play": "Save",
+      "why": "Sponsor left, use is -31% since June, 3 tickets open, and renewal is 2027-10-15.",
+      "do": "Call your most senior contact and find who now decides the renewal.",
+      "ask": "Who decides on this renewal now, and what would stop them signing?"
+     },
+     {
+      "customer": "Morwick Marine",
+      "play": "Save",
+      "why": "Use is -46% since June, with 2 tickets open. Renewal is 2027-11-15.",
+      "do": "Read both open tickets, then call your main contact about the drop.",
+      "ask": "What changed in your work that has you using us less?"
+     },
+     {
+      "customer": "Tindale Water Testing",
+      "play": "Save",
+      "why": "Sponsor left and 5 tickets are open, though use is up 8%. Renewal is 2027-11-15.",
+      "do": "Give each open ticket an owner and date, then find the new sponsor.",
+      "ask": "Which open problem would most affect your decision to renew?"
+     },
+     {
+      "customer": "Pryor Vale Seeds",
+      "play": "Save",
+      "why": "Sponsor left and 5 tickets are open. Use is up 5% since June.",
+      "do": "Review the 5 tickets with support and agree fix dates.",
+      "ask": "Who owns this now, and which problems matter most to them?"
+     },
+     {
+      "customer": "Brindlecote Vet Labs",
+      "play": "Save",
+      "why": "Use is -31% since June with no open tickets. Limit used is 22%.",
+      "do": "Book a call with your main contact about the drop in use.",
+      "ask": "What are your teams doing now that they used to do with us?"
+     },
+     {
+      "customer": "Dunmarrow Air Quality",
+      "play": "Grow",
+      "why": "At 96% of limit, use up 17% since June, 2 tickets open.",
+      "do": "Check both tickets and clear them before you raise a bigger limit.",
+      "ask": "Is anything in the open tickets holding you back?"
+     },
+     {
+      "customer": "Ferncastle Biologics",
+      "play": "Grow",
+      "why": "At 96% of limit, use up 38% since June. Renewal is 2027-12-15.",
+      "do": "Meet your contact to review use against the limit.",
+      "ask": "How much do you expect to use over the next year?"
+     },
+     {
+      "customer": "Stellan Coatings",
+      "play": "Grow",
+      "why": "At 96% of limit, use up 38% since June, no open tickets.",
+      "do": "Share the use trend with your contact and ask about plans.",
+      "ask": "What work is driving the rise, and will it last?"
+     },
+     {
+      "customer": "Orrin Valley Labs",
+      "play": "Grow",
+      "why": "At 96% of limit, use up 38% since June, 1 ticket open.",
+      "do": "Check the open ticket, then set up a talk about the limit.",
+      "ask": "What happens to your work if you reach the limit?"
+     },
+     {
+      "customer": "Averleigh Plant Science",
+      "play": "Grow",
+      "why": "At 88% of limit, use up 8% since June, 1 ticket open.",
+      "do": "Check the open ticket and ask your contact about coming work.",
+      "ask": "Do you expect to need more than your current limit this year?"
+     },
+     {
+      "customer": "Pellworth Foods Lab",
+      "play": "Renew",
+      "why": "Use up 38% since June, 22% of limit used. Renewal is 2027-11-15.",
+      "do": "Confirm the renewal steps and who signs.",
+      "ask": "Is there anything that would keep you from renewing as you are?"
+     }
+    ],
+    "at_risk": 3010000,
+    "up_soon": 11210000
+   },
+   "decision": {
+    "by": "Arlo Finch",
+    "at": "2026-12-30T20:49:10Z"
+   },
+   "seconds": 10.7,
+   "usd": 0.0186
+  },
+  {
+   "id": "measure",
+   "stage": "grow",
+   "name": "Learn and repeat",
+   "person": "Petra Lindholm",
+   "role": "Revenue operations lead",
+   "button": "Send the next order",
+   "status": "done",
+   "runs": [
+    {
+     "agent": "results-analyst",
+     "model": "opus",
+     "usd": 0.0529,
+     "seconds": 14.1
+    }
+   ],
+   "moves": [],
+   "sent_back": [],
+   "result": {
+    "counts": {
+     "contacted": 4,
+     "replied": 4,
+     "said_yes": 2,
+     "started": 2,
+     "samples_loaded": 294500,
+     "billed_first_month": 40076.67,
+     "deals_won": 2500000,
+     "started_without_a_message": [
+      "Brindlecote Vet Labs",
+      "Corvane Therapeutics"
+     ]
+    },
+    "read": {
+     "headline": "Customers loaded 294,500 samples, but Halvern hasn't started and date order keeps causing trouble.",
+     "worked": [
+      "Ferncastle loaded 51,400 samples, then signed a $600,000 a year expansion and said the import settled it.",
+      "Orrin Valley loaded 200,000 samples. Its $250,000 a year seats deal is still open until that load is checked.",
+      "Corvane and Brindlecote started without a launch message. Corvane loaded 39,000 samples and Brindlecote loaded 4,100."
+     ],
+     "not_working": [
+      "Halvern said yes on 11 February but has loaded 0 samples. Its temps were due to finish on 26 February.",
+      "Date order is a problem for Orrin Valley, Corvane and Ferncastle. Corvane's dates came in swapped.",
+      "Of the $2,500,000 in deals won, $1,900,000 is Quillmere, which signed for offline mode. Don't count that as launch revenue."
+     ],
+     "help": {
+      "customer": "Halvern Proteins",
+      "why": "They want the import, but the person due to set it up left with the temp. They asked for half an hour with someone.",
+      "do": "Book the half hour this week and load their first file together on the call. Also answer their question about reading photos of paper forms."
+     },
+     "credit": [
+      {
+       "deal": "DL-51",
+       "verdict": "Credit",
+       "why": "Ferncastle asked for the import at both sites, used it 6 times, and said loading samples in one go settled the deal."
+      },
+      {
+       "deal": "DL-60",
+       "verdict": "No credit",
+       "why": "Quillmere signed for offline mode, and nobody mentioned the import."
+      }
+     ],
+     "next_request": {
+      "name": "Get date order right for each site",
+      "words": "Fix the date order problem in imports. Orrin Valley has to choose the order by hand on every file. Corvane's dates came in swapped until they found the setting. Ferncastle's two sites write dates in opposite orders. These must stay true: a customer sets the order no more than once per site, one site's order never changes another's, dates are never swapped without the customer knowing, and customers can still correct the order.",
+      "asked_by": [
+       "Orrin Valley Labs",
+       "Corvane Therapeutics",
+       "Ferncastle Biologics"
+      ]
+     }
+    },
+    "deals": [
+     {
+      "id": "DL-51",
+      "customer": "Ferncastle Biologics",
+      "name": "Second site expansion",
+      "status": "Won",
+      "date": "2027-03-02",
+      "yearly": 600000,
+      "note": "Mara Voss: 'Loading our samples in one go is what settled it.'"
+     },
+     {
+      "id": "DL-60",
+      "customer": "Quillmere Research",
+      "name": "Cold storage teams",
+      "status": "Won",
+      "date": "2027-02-25",
+      "yearly": 1900000,
+      "note": "Signed for offline mode. Nobody mentioned the import."
+     },
+     {
+      "id": "DL-57",
+      "customer": "Orrin Valley Labs",
+      "name": "Extra seats",
+      "status": "Open",
+      "yearly": 250000,
+      "note": "Decides after the full load is checked."
+     }
+    ],
+    "use": [
+     {
+      "customer": "Ferncastle Biologics",
+      "first_import": "2027-02-17",
+      "imports": 6,
+      "samples": 51400
+     },
+     {
+      "customer": "Orrin Valley Labs",
+      "first_import": "2027-02-24",
+      "imports": 3,
+      "samples": 200000
+     },
+     {
+      "customer": "Halvern Proteins",
+      "first_import": null,
+      "imports": 0,
+      "samples": 0
+     },
+     {
+      "customer": "Brindlecote Vet Labs",
+      "first_import": "2027-03-01",
+      "imports": 1,
+      "samples": 4100
+     },
+     {
+      "customer": "Corvane Therapeutics",
+      "first_import": "2027-02-19",
+      "imports": 4,
+      "samples": 39000
+     }
+    ],
+    "credited": 600000,
+    "order": {
+     "id": "next-order",
+     "team": "Product",
+     "customer": "Helix Biosciences",
+     "from": "Revenue operations lead",
+     "words": "Fix the date order problem in imports. Orrin Valley has to choose the order by hand on every file. Corvane's dates came in swapped until they found the setting. Ferncastle's two sites write dates in opposite orders. These must stay true: a customer sets the order no more than once per site, one site's order never changes another's, dates are never swapped without the customer knowing, and customers can still correct the order."
+    }
+   },
+   "decision": {
+    "by": "Petra Lindholm",
+    "at": "2026-12-30T20:50:22Z"
+   },
+   "seconds": 14.1,
+   "usd": 0.0529
+  }
+ ]
+}
