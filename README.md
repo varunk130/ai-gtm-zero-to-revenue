@@ -4,7 +4,9 @@
 
 [The 20 GTM workflows](#the-20-gtm-workflows) · [How it works](#how-it-works) · [Run it](#run-it) · [What went wrong](#what-went-wrong)
 
-![The overview page: signed revenue, a forecast range and the six stages of the cycle](docs/overview.jpg)
+![The demo in use: two data sources fill in 120 accounts, a price ceiling brings every bill under the limit, a claim is checked, a discount moves past what anyone may approve, and the forecast falls without the doubtful deals](docs/demo.gif)
+
+*The demo in use, about 25 seconds. [Run it](#run-it) to try it yourself. It needs no account or key.*
 
 > **Sample data only.** Helix Biosciences and all its customers, people, prices, messages and revenue are made up. Any match with a real company or person is a coincidence. Nothing is ever sent, and nothing connects to a real system.
 
@@ -22,6 +24,8 @@
 Sources are in [The market](#the-market).
 
 ## The 20 GTM workflows
+
+![The overview page: signed revenue, a forecast range and the six stages of the cycle](docs/overview.jpg)
 
 Helix Biosciences sells lab software and wants to launch a new product, Sample Intake. Follow it through six stages.
 
